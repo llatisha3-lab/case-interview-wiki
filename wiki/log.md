@@ -104,3 +104,8 @@ type: log
 - 診斷：問題在 ③ 大綱出現，根本原因是 ① 沒有讀者設定、② 從 wiki 出發挑素材、「素材不足標為補充」規則，⑥ 只核對正確性
 - 修訂 outputs/slides-workflow.md：作者層／讀者層、讀者設定、③-1 讀者視角自查、⑥B 讀者視角核對與禁用詞、⑧ 試看與診斷迴圈
 - 更新 CLAUDE.md outputs 規則；record.md 新增「測試回饋：1st test」
+
+## [2026-11-28] schema | 流程圖 v2 改為提案，與使用者討論中
+- 使用者要求：保留 v1、v2 兩版流程圖，討論同意後才更新流程檔
+- outputs/slides-workflow.md 與 CLAUDE.md 的 outputs 規則還原為 v1（commit 8e48b1a 版本）
+- record.md 新增「流程圖版本」：v1、v2 Mermaid 與差異表；1st test 診斷中的流程修正改標為提案
