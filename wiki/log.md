@@ -97,3 +97,10 @@ type: log
 - 新增：outputs/case-interview-intro/case-interview-intro.html（19 頁、單一檔案、離線可開、方向鍵換頁、先想再看、列印時展開答案）
 - 核對：版面無溢出；數字與 script.md 一致；18 頁有 Source 註腳
 - 調整：先想再看 4 頁改為揭曉前顯示問句標題；script.md、record.md 同步更新
+
+## [2026-11-28] schema | 依簡報 1st test 回饋修訂通用流程
+- outputs/case-interview-intro/case-interview-intro.html 改名為 case-interview-intro_1st-test.html（內容未改）
+- 使用者回饋：簡報提到讀者不知道的其他範例；出現「本 wiki 尚無官方案例」等不必要資訊
+- 診斷：問題在 ③ 大綱出現，根本原因是 ① 沒有讀者設定、② 從 wiki 出發挑素材、「素材不足標為補充」規則，⑥ 只核對正確性
+- 修訂 outputs/slides-workflow.md：作者層／讀者層、讀者設定、③-1 讀者視角自查、⑥B 讀者視角核對與禁用詞、⑧ 試看與診斷迴圈
+- 更新 CLAUDE.md outputs 規則；record.md 新增「測試回饋：1st test」
