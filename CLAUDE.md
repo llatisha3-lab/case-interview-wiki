@@ -28,8 +28,8 @@
 
 - 用 wiki 內容產出給別人看的成品，例如投影片、講義。**wiki 是素材，outputs 是成品**，兩者分開。
 - 每個成品一個子資料夾，以英文小寫、`-` 連接命名，例如 `outputs/case-interview-intro/`。
-- **製作簡報一律依 [outputs/slides-workflow.md](outputs/slides-workflow.md)**（含流程圖、確認點、核對與回寫 wiki 的規則）。
-- 子資料夾內通常包含：`record.md`（需求、讀者設定、素材、風格、進度、核對結果、測試回饋）、`outline.md`（大綱）、`script.md`（每頁文字稿）、成品檔（如 `.html`）。
+- **製作簡報一律依 [outputs/slides-workflow.md](outputs/slides-workflow.md)**（含流程圖、2 個確認點、逐字稿檢查與回寫 wiki 的規則）。
+- 子資料夾內通常包含：`record.md`（需求、讀者設定、風格、素材、進度、檢查結果、測試回饋）、`outline.md`（大綱）、`script.md`（逐字稿）、成品檔（如 `.html`）。
 - 成品中的數字與說法必須來自 wiki，並在作者層（record／outline／script）標註引用的 wiki 頁面；wiki 沒有的內容要先補進 wiki，或刪減該段。
 - **讀者看不到 wiki**：成品上不出現 wiki 的內部狀態或管理用語（如「本 wiki」「尚無案例」），讀者沒看過的案例要先介紹或不用。詳見通用流程的「讀者視角規則」。
 - outputs 不列入 `wiki/index.md`，但製作過程要在 `wiki/log.md` 記錄（動作用 `output`）。
@@ -130,3 +130,9 @@ sources 頁另加：`raw_file`（raw 檔名）、`publisher`（出版者）、`y
 
 - 每次 ingest、歸檔的 query、lint、schema 修改都 commit 一次，訊息格式：`<動作>: <摘要>`。
 - 不 commit 含個資或機密的檔案。
+
+## 分享（GitHub）
+
+- 公開儲存庫：`llatisha3-lab/case-interview-wiki`；簡報透過 GitHub Pages 播放。
+- **推送一律用 `sh tools/export-github.sh`**：它會推送一份副本，拿掉 `raw/*.pdf`（其他網站的內容不公開散布）、作者改為 GitHub noreply 信箱；本機 repo 不受影響。
+- 不要直接 `git push` 本機 repo（本機紀錄含 PDF）。

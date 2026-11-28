@@ -157,3 +157,9 @@ type: log
 ## [2026-11-28] output | GitHub Pages 開啟
 - 簡報連結可開啟：https://llatisha3-lab.github.io/case-interview-wiki/outputs/case-interview-intro/case-interview-intro.html（19 頁、換頁與先想再看正常）
 - wiki 連結：https://github.com/llatisha3-lab/case-interview-wiki/blob/main/wiki/index.md
+
+## [2026-11-28] schema | 簡報流程圖 v5（精簡）
+- 使用者要求：風格在 ① 釐清需求時一起確認；刪除大綱後的 ③-1 讀者視角自查；逐字稿完成後再檢查一次（⑤ A 正確性＋B 讀者視角），之後才製作簡報（⑥）
+- 更新：outputs/slides-workflow.md（流程圖、步驟表、規則、修訂紀錄）、CLAUDE.md（outputs 規則用詞、新增「分享（GitHub）」）、record.md（新增 v5、v4 標為被取代、討論紀錄）
+- 確認點：3 個 → 2 個（大綱、試看）
+- 已推送到 GitHub
