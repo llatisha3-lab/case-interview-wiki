@@ -34,7 +34,7 @@ updated: 2026-11-28
 | **2nd：⑤ 製作 HTML** | ✅ | [case-interview-intro.html](case-interview-intro.html) |
 | **2nd：⑥ 核對** | ✅ A 正確性＋B 讀者視角 | 本檔「核對結果：2nd」 |
 | **2nd：⑦ 收尾** | ✅ | wiki/log.md、git commit |
-| **2nd：⏸ ⑧ 使用者試看** | ⏳ 等待使用者試看 | |
+| **2nd：⏸ ⑧ 使用者試看** | ✅ 2026-11-28 使用者確認沒問題，完成 | |
 
 ## 需求
 

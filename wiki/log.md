@@ -132,3 +132,6 @@ type: log
 - 新增：script.md（2nd）、case-interview-intro.html（2nd）；1st test 版本保留為 *_1st-test
 - ⑥ 核對：A 正確性（數字、頁數、Source）與 B 讀者視角（禁用詞 0 筆、其他案例只在 P19、術語皆有解釋）通過；修正 P10 profit tree 超出欄位
 - 狀態：等待使用者 ⑧ 試看
+
+## [2026-11-28] output | Case Interview 入門與實作投影片 2nd：完成
+- ⑧ 使用者試看沒問題，簡報完成：outputs/case-interview-intro/case-interview-intro.html
