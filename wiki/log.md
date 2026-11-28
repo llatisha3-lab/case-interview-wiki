@@ -115,3 +115,8 @@ type: log
 
 ## [2026-11-28] schema | 流程圖 v4 提案
 - 依使用者意見拿掉作者層／讀者層外框；record.md 新增 v4 與討論紀錄；通用流程檔仍為 v1
+
+## [2026-11-28] schema | 簡報流程圖 v4 定案
+- 使用者確認 v4 → 寫入 outputs/slides-workflow.md（v2 的文字規則＋v4 流程圖；作者層／讀者層只寫在文字規則）
+- CLAUDE.md outputs 規則：重新加入「讀者看不到 wiki」與作者層引用規則
+- record.md：v4 標為定案，v2、v3 標為未採用，討論紀錄補上定案
