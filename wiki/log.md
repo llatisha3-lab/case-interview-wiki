@@ -92,3 +92,8 @@ type: log
 ## [2026-11-28] 更正 | Coffee Shop「平均 1 杯」的解讀
 - 使用者指正：題目的「平均一天 1 杯」是指會喝咖啡的人，不是 10 萬人都喝；前一筆紀錄中「用詞與官方計算不一致」的判斷有誤
 - 更新：sources/2026-11-28_bain_coffee-shop-case 移除 ⚠️，改為補充說明；script.md P12 面試官台詞、P13 題目與說明框；record.md
+
+## [2026-11-28] output | Case Interview 入門與實作投影片：HTML 完成
+- 新增：outputs/case-interview-intro/case-interview-intro.html（19 頁、單一檔案、離線可開、方向鍵換頁、先想再看、列印時展開答案）
+- 核對：版面無溢出；數字與 script.md 一致；18 頁有 Source 註腳
+- 調整：先想再看 4 頁改為揭曉前顯示問句標題；script.md、record.md 同步更新
