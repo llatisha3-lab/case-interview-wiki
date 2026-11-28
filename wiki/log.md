@@ -109,3 +109,6 @@ type: log
 - 使用者要求：保留 v1、v2 兩版流程圖，討論同意後才更新流程檔
 - outputs/slides-workflow.md 與 CLAUDE.md 的 outputs 規則還原為 v1（commit 8e48b1a 版本）
 - record.md 新增「流程圖版本」：v1、v2 Mermaid 與差異表；1st test 診斷中的流程修正改標為提案
+
+## [2026-11-28] schema | 流程圖 v3 提案
+- record.md「流程圖版本」新增 v3（依 5 個討論點精簡：縮短節點、作者層／讀者層外框、3 個確認點、FIX 不畫回頭箭頭）；通用流程檔仍為 v1
