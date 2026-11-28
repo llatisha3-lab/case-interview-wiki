@@ -9,7 +9,7 @@ updated: 2026-11-28
 # 「Case Interview 入門與實作」投影片 — 大綱
 
 共 **19 頁**：封面 1｜Part 1 入門 6｜Part 2 實操 10｜收尾 2
-製作流程見 [workflow.md](workflow.md)。
+需求、風格與進度見 [record.md](record.md)；製作流程見 [通用流程](../slides-workflow.md)。
 
 **標記說明**
 - 💬 模擬對話頁：面試官／候選人一來一往，旁邊或下方放「📌 說明」框

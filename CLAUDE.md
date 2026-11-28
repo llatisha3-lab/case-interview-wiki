@@ -28,7 +28,8 @@
 
 - 用 wiki 內容產出給別人看的成品，例如投影片、講義。**wiki 是素材，outputs 是成品**，兩者分開。
 - 每個成品一個子資料夾，以英文小寫、`-` 連接命名，例如 `outputs/case-interview-intro/`。
-- 子資料夾內通常包含：`workflow.md`（製作流程圖）、`outline.md`（大綱）、`script.md`（每頁文字稿）、成品檔（如 `.html`）。
+- **製作簡報一律依 [outputs/slides-workflow.md](outputs/slides-workflow.md)**（含流程圖、確認點、核對與回寫 wiki 的規則）。
+- 子資料夾內通常包含：`record.md`（需求、素材、風格、進度、核對結果）、`outline.md`（大綱）、`script.md`（每頁文字稿）、成品檔（如 `.html`）。
 - 成品中的數字與說法必須來自 wiki，並標註引用的 wiki 頁面；wiki 沒有的內容要先補進 wiki 或明確標示為補充。
 - outputs 不列入 `wiki/index.md`，但製作過程要在 `wiki/log.md` 記錄（動作用 `output`）。
 

@@ -77,3 +77,8 @@ type: log
 
 ## [2026-11-28] output | Case Interview 入門與實作投影片：風格確認
 - workflow.md 填入風格設定：顧問簡報風、聊天氣泡、對話中英對照、先想再看互動、頁尾 Source 註腳
+
+## [2026-11-28] schema | 簡報製作流程改為通用版
+- 新增：outputs/slides-workflow.md（以 wiki 為知識來源製作任何簡報的通用流程圖：釐清需求 → 盤點素材（不足則補 wiki）→ 大綱 ⏸ → 風格 ⏸ → 文字稿 → 製作 → 核對 → 收尾，並含回寫 wiki）
+- outputs/case-interview-intro/workflow.md 改名為 record.md，改寫為依通用流程的製作紀錄（需求、素材、風格、進度）
+- 更新：CLAUDE.md 的 outputs 規則指向通用流程；outline.md 連結
