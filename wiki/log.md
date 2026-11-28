@@ -147,3 +147,9 @@ type: log
 - 使用者決定：改上傳 GitHub 公開儲存庫 llatisha3-lab/case-interview-wiki；來源 PDF 不上傳；刪除兩個 claude.ai 分享頁面（已刪除，連結失效）
 - 移除 outputs/share/（claude.ai 發布用副本）
 - 新增：README.md（給老師的入口）、raw/README.md（說明 PDF 不公開）、.nojekyll（GitHub Pages 直接提供 HTML）、tools/export-github.sh（匯出不含 PDF、作者改為 noreply 信箱的副本並推送；本機紀錄不變）
+
+## [2026-11-28] output | 推送到 GitHub
+- 以 tools/export-github.sh 推送至 git@github.com:llatisha3-lab/case-interview-wiki.git（公開）
+- 驗證：遠端 23 筆 commit、PDF 0 份、作者皆為 noreply 信箱；wiki 頁面可開啟
+- 待使用者開啟 GitHub Pages 後，簡報連結才會生效
+- 之後更新：本機 commit 後再跑一次 sh tools/export-github.sh
