@@ -135,3 +135,10 @@ type: log
 
 ## [2026-11-28] output | Case Interview 入門與實作投影片 2nd：完成
 - ⑧ 使用者試看沒問題，簡報完成：outputs/case-interview-intro/case-interview-intro.html
+
+## [2026-11-28] output | 分享連結（交給老師）
+- 簡報：https://claude.ai/artifact/LYMVRdjW9CS9h8zpgoFPhx（發布用副本 outputs/share/case-interview-intro.html，內容同 2nd 版）
+- wiki：https://claude.ai/artifact/S5XQg6zkhVD7wX2MPDsL9e（outputs/share/wiki-site/：index.html＋wiki.json＋raw/ 6 份 PDF；頁面間連結可點、來源頁可開原文 PDF）
+- 兩個頁面預設私人，需由使用者在 claude.ai 的 Share 選單開放給老師
+- 驗證：本機伺服器測試 24 頁內部連結與 6 份 PDF 皆可開啟；claude.ai 上的實際頁面未在內建瀏覽器檢視（未登入）
+- wiki 更新後需重新產生 wiki.json 並重新發布才會同步

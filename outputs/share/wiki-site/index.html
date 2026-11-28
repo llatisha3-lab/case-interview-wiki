@@ -1,0 +1,147 @@
+<title>Case Interview Wiki</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: sticky top bar; left page list + reading column; stacks to one column under 860px */
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --ink:#1b2430; --muted:#5d6878; --line:#dde2e9;
+  --accent:#1f5fa8; --accent-soft:#e7eff9; --navy:#0b2a4a; --code:#eef1f5; --warn:#9a4a00;
+  --font-body:"PingFang TC","Noto Sans TC","Microsoft JhengHei","Heiti TC",system-ui,sans-serif;
+  --font-mono:"SF Mono",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#12161c; --panel:#1a2029; --ink:#e4e8ee; --muted:#9aa5b4; --line:#2c3440;
+  --accent:#7fb0ee; --accent-soft:#1e2c3f; --navy:#cfe0f5; --code:#232b36; --warn:#f0a35c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12161c; --panel:#1a2029; --ink:#e4e8ee; --muted:#9aa5b4; --line:#2c3440;
+  --accent:#7fb0ee; --accent-soft:#1e2c3f; --navy:#cfe0f5; --code:#232b36; --warn:#f0a35c; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.7;margin:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--panel)}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--panel);border-bottom:1px solid var(--line)}
+.bar-in{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding-block:10px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.brand{font-weight:700;color:var(--navy);font-size:17px;letter-spacing:.01em;text-decoration:none}
+.bar nav{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px}
+.bar nav a{text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:260px minmax(0,1fr);gap:28px;padding-block:24px 48px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+aside{font-size:14px;line-height:1.5}
+aside h3{font-size:12px;letter-spacing:.08em;color:var(--muted);margin:18px 0 6px;font-weight:700}
+aside h3:first-child{margin-top:0}
+aside ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+aside a{display:block;padding:4px 8px;border-radius:6px;text-decoration:none;color:var(--ink)}
+aside a:hover{background:var(--accent-soft)}
+aside a[aria-current="page"]{background:var(--accent-soft);color:var(--accent);font-weight:700}
+main{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:28px clamp(18px,4vw,44px);min-width:0}
+.meta{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 14px;margin-bottom:6px}
+.meta span{background:var(--code);border-radius:4px;padding:0 8px}
+article{max-width:72ch}
+article h1{font-size:28px;line-height:1.3;color:var(--navy);margin:4px 0 16px;text-wrap:balance}
+article h2{font-size:21px;color:var(--navy);margin:32px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line);text-wrap:balance}
+article h3{font-size:17px;color:var(--navy);margin:24px 0 8px}
+article p,article li{margin:6px 0}
+article blockquote{margin:12px 0;padding:8px 14px;border-left:3px solid var(--accent);background:var(--accent-soft)}
+article code{font-family:var(--font-mono);font-size:.9em;background:var(--code);padding:1px 5px;border-radius:4px}
+article pre{background:var(--code);padding:12px 14px;border-radius:8px;overflow-x:auto;line-height:1.5}
+article pre code{background:none;padding:0}
+.tbl{overflow-x:auto;margin:12px 0}
+article table{border-collapse:collapse;font-size:14.5px;line-height:1.5;min-width:100%}
+article th{background:var(--navy);color:var(--panel);text-align:left;padding:7px 10px;font-weight:600}
+article td{border-bottom:1px solid var(--line);padding:7px 10px;vertical-align:top}
+a.pdf::after{content:" PDF";font-size:11px;font-weight:700;color:var(--muted)}
+.foot{margin-top:36px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.status{color:var(--muted)}
+@media (max-width:860px){.wrap{grid-template-columns:minmax(0,1fr)} aside{order:2}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+
+<header class="bar"><div class="bar-in">
+  <a class="brand" href="#index">Case Interview Wiki</a>
+  <nav aria-label="主要連結">
+    <a href="#index">目錄</a>
+    <a href="#log">更新紀錄</a>
+    <a href="https://claude.ai/artifact/LYMVRdjW9CS9h8zpgoFPhx" target="_blank" rel="noopener">入門簡報</a>
+  </nav>
+</div></header>
+
+<div class="wrap">
+  <aside id="side" aria-label="所有頁面"><p class="status">載入頁面清單…</p></aside>
+  <main>
+    <div class="meta" id="meta"></div>
+    <article id="doc"><p class="status">載入中…</p></article>
+    <div class="foot">管顧 case interview（MBB／Big4）研究知識庫。來源原文 PDF 可從各來源頁開啟。</div>
+  </main>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/4.3.0/marked.min.js"></script>
+<script>
+(function(){
+  var pages={}, ids={}, paths={}, titles={};
+  var GROUPS=[['wiki/frameworks/','解題框架 Frameworks'],['wiki/concepts/','概念與技巧 Concepts'],['wiki/sources/','來源 Sources']];
+  function idOf(p){
+    var s=p.replace(/^wiki\//,'').replace(/\.md$/,'');
+    return s.replace(/[^A-Za-z0-9]+/g,'-').replace(/^-|-$/g,'').toLowerCase();
+  }
+  function splitFront(t){
+    var m=t.match(/^---\n([\s\S]*?)\n---\n?/);
+    var meta={};
+    if(m){m[1].split('\n').forEach(function(l){var i=l.indexOf(':');if(i>0)meta[l.slice(0,i).trim()]=l.slice(i+1).trim();});t=t.slice(m[0].length);}
+    return {meta:meta,body:t};
+  }
+  function resolve(base,rel){
+    var parts=base.split('/');parts.pop();
+    rel.split('/').forEach(function(x){if(x==='..')parts.pop();else if(x!=='.'&&x!=='')parts.push(x);});
+    return parts.join('/');
+  }
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function buildSide(){
+    var h='<h3>總覽</h3><ul><li><a href="#index">目錄 index</a></li><li><a href="#log">更新紀錄 log</a></li></ul>';
+    GROUPS.forEach(function(g){
+      var list=Object.keys(pages).filter(function(p){return p.indexOf(g[0])===0;});
+      if(!list.length)return;
+      h+='<h3>'+esc(g[1])+'</h3><ul>'+list.map(function(p){return '<li><a href="#'+ids[p]+'">'+esc(titles[p])+'</a></li>';}).join('')+'</ul>';
+    });
+    document.getElementById('side').innerHTML=h;
+  }
+  function show(){
+    var id=(location.hash||'').slice(1)||'index';
+    var p=paths[id]||'wiki/index.md';
+    var fr=splitFront(pages[p]);
+    var html=marked.parse(fr.body,{mangle:false,headerIds:false});
+    var doc=document.getElementById('doc');
+    doc.innerHTML=html;
+    doc.querySelectorAll('table').forEach(function(t){var d=document.createElement('div');d.className='tbl';t.parentNode.insertBefore(d,t);d.appendChild(t);});
+    doc.querySelectorAll('a[href]').forEach(function(a){
+      var href=a.getAttribute('href');
+      if(/^https?:/i.test(href)){a.target='_blank';a.rel='noopener';return;}
+      if(href.charAt(0)==='#')return;
+      var clean=decodeURIComponent(href.split('#')[0]);
+      var target=resolve(p,clean);
+      if(/\.md$/i.test(target)&&pages[target]){a.setAttribute('href','#'+ids[target]);return;}
+      if(/\.pdf$/i.test(target)&&target.indexOf('raw/')===0){a.setAttribute('href',target);a.target='_blank';a.rel='noopener';a.classList.add('pdf');return;}
+      a.removeAttribute('href');a.title='這個連結指向 wiki 以外的檔案';
+    });
+    var m=fr.meta, bits=[];
+    if(m.type)bits.push('類型：'+m.type);
+    if(m.updated)bits.push('更新：'+m.updated);
+    if(m.sources&&/^\[.+\]$/.test(m.sources))bits.push('引用來源：'+m.sources.slice(1,-1).split(',').length+' 份');
+    document.getElementById('meta').innerHTML=bits.map(function(b){return '<span>'+esc(b)+'</span>';}).join('');
+    document.querySelectorAll('aside a').forEach(function(a){if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
+    document.title=(titles[p]&&p!=='wiki/index.md'?titles[p]+'｜':'')+'Case Interview Wiki';
+    window.scrollTo(0,0);
+  }
+  fetch('wiki.json').then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(data){
+    pages=data;
+    Object.keys(pages).forEach(function(p){
+      var id=idOf(p); ids[p]=id; paths[id]=p;
+      var fr=splitFront(pages[p]); titles[p]=fr.meta.title||p.split('/').pop().replace(/\.md$/,'');
+    });
+    buildSide(); show();
+    window.addEventListener('hashchange',show);
+  }).catch(function(){
+    document.getElementById('doc').innerHTML='<p class="status">頁面資料載入失敗，請重新整理再試一次。</p>';
+  });
+})();
+</script>
