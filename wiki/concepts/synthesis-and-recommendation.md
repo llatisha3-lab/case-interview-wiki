@@ -1,0 +1,39 @@
+---
+title: Synthesis 與建議
+type: concept
+tags: [synthesis, recommendation, so-what, 80-20]
+sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_mckinsey_electro-light-case]
+created: 2026-11-28
+updated: 2026-11-28
+---
+
+# Synthesis 與建議
+
+## 最後一步：Deliver a recommendation
+提出建議 → 說明支持它的主要理由 → 提出若有更多時間會做的下一步。（來源：[HTCI 指南](../sources/2026-11-28_hackingthecaseinterview_case-interview-guide.md)）
+
+## 四個核心原則（HTCI Tips）
+| 原則 | 說明 |
+|---|---|
+| **#1 搞清楚問題** | 回答錯的問題是最快失敗的方式；開頭就確認目標 |
+| **#6 每題都問 so what** | 每個答案都連回 case 目標：這對整體問題代表什麼？ |
+| **#7 建議要堅定** | 不要在兩個建議之間搖擺，選一個並給出理由 |
+| **#8 80/20** | 沒時間回答所有問題，專注在對答案影響最大的那些 |
+
+## So what 範例
+[Electro-Light](../sources/2026-11-28_mckinsey_electro-light-case.md) Q2：算出 12.5% 後，官方答案沒有停在數字，而是補一句「**因此 Electro-Light 必須成為市場第二名**」。這就是把計算結果轉成商業意涵。
+
+## 建議的結構
+```
+結論（Yes/No/做什麼）
+├── 理由 1（附數字）
+├── 理由 2
+├── 理由 3
+├── 風險
+└── 下一步
+```
+
+## 相關頁面
+- [Case Interview 總覽](case-interview-overview.md)
+- [Breakeven Analysis](breakeven-analysis.md)
+- [質化題](qualitative-questions.md)
