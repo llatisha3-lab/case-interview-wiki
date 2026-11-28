@@ -64,3 +64,9 @@ type: log
 ## [2026-11-28] output | Case Interview 入門與實作投影片：製作流程圖
 - 新增：outputs/case-interview-intro/workflow.md（Mermaid 流程圖、各步驟輸入產出、素材對照）
 - 需求：新手對象、15–20 頁、6 種題型＋Bain Coffee Shop 模擬對話實操、單一 HTML 檔、大綱完成後由使用者確認
+
+## [2026-11-28] output | Case Interview 入門與實作投影片：大綱
+- 新增：outputs/case-interview-intro/outline.md（19 頁：封面 1、入門 6、Coffee Shop 實操 10、收尾 2）
+- 更新：workflow.md 步驟狀態
+- 核對：連結皆有效；700 萬杯、204,675 杯、約 2.9% 市占與 wiki 一致
+- 狀態：等待使用者確認大綱
