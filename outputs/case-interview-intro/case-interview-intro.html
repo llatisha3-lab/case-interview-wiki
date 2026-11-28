@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case Interview 入門與實作</title>
+<style>
+:root{
+  --navy:#0b2a4a; --blue:#1f5fa8; --blue-soft:#e8f0fa; --ink:#1c2430; --muted:#5b6675;
+  --line:#d5dbe3; --bg:#ffffff; --page:#eef1f5; --note:#fff8e1; --note-line:#e0a800;
+  --green-soft:#e6f2ec; --green:#2e7d55; --warn:#b54708;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html,body{height:100%;background:var(--page);color:var(--ink);
+  font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei","Heiti TC",system-ui,sans-serif;}
+#viewport{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+#deck{width:1280px;height:720px;position:relative;transform-origin:center center}
+.slide{position:absolute;inset:0;background:var(--bg);display:none;flex-direction:column;
+  padding:40px 64px 0;box-shadow:0 4px 24px rgba(11,42,74,.12)}
+.slide.active{display:flex}
+.tag{font-size:13px;letter-spacing:.08em;color:var(--blue);font-weight:700}
+h2{font-size:30px;line-height:1.3;color:var(--navy);margin-top:6px;padding-bottom:14px;border-bottom:2px solid var(--navy)}
+.body{flex:1;min-height:0;padding-top:22px;font-size:18px;line-height:1.6;display:flex;flex-direction:column;gap:14px}
+.source{font-size:11px;color:var(--muted);border-top:1px solid var(--line);padding:8px 0 12px;margin-top:8px}
+ul.plain{list-style:none}
+ul.dots{padding-left:22px}
+ul.dots li{margin:4px 0}
+b,strong{color:var(--navy)}
+.cols{display:flex;gap:28px;min-height:0;flex:1}
+.cols>.main{flex:1.8;display:flex;flex-direction:column;gap:12px;min-width:0}
+.cols>.side{flex:1;display:flex;flex-direction:column;gap:12px;min-width:0}
+table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.45}
+th{background:var(--navy);color:#fff;text-align:left;padding:8px 12px;font-weight:600}
+td{padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:nth-child(even) td{background:#f7f9fb}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tr.total td{font-weight:700;color:var(--navy);background:var(--blue-soft)}
+.note{background:var(--note);border-left:4px solid var(--note-line);padding:10px 14px;font-size:15.5px;line-height:1.55}
+.note .label{font-weight:700;color:#7a5a00;margin-right:6px}
+.warn{color:var(--warn);font-weight:700}
+.big{font-size:22px}
+/* chat */
+.chat{display:flex;flex-direction:column;gap:8px}
+.msg{max-width:90%;padding:8px 14px;border-radius:14px;font-size:14.5px;line-height:1.45;position:relative}
+.msg .who{font-size:12px;font-weight:700;margin-bottom:3px}
+.msg .en{color:#2b3440}
+.msg .zh{color:var(--ink);margin-top:4px;padding-top:4px;border-top:1px dashed rgba(0,0,0,.15)}
+.msg.int{align-self:flex-start;background:#eef1f5;border-top-left-radius:4px}
+.msg.int .who{color:var(--muted)}
+.msg.cand{align-self:flex-end;background:var(--blue-soft);border-top-right-radius:4px}
+.msg.cand .who{color:var(--blue);text-align:right}
+/* think-first */
+.think{border:2px dashed var(--blue);border-radius:12px;padding:12px 14px;background:#fbfdff}
+.think .q{font-size:15.5px}
+.think .q .t{font-weight:700;color:var(--blue);margin-right:6px}
+.reveal-btn{margin-top:10px;font:inherit;font-size:14px;background:var(--blue);color:#fff;border:0;border-radius:8px;padding:6px 14px;cursor:pointer}
+.reveal-btn:hover{background:var(--navy)}
+.answer{display:none;margin-top:10px;flex-direction:column;gap:10px}
+.think.open .answer{display:flex}
+.think.open .reveal-btn{display:none}
+.think.open{border-style:solid;border-color:var(--line);background:#fff}
+pre.calc{font-family:"SF Mono",Menlo,Consolas,monospace;font-size:14.5px;white-space:pre-wrap;background:var(--navy);color:#fff;padding:12px 16px;border-radius:8px;line-height:1.7}
+/* cover */
+.slide.cover{background:var(--navy);color:#fff;justify-content:center;padding:0 96px}
+.cover .kicker{font-size:15px;letter-spacing:.12em;color:#9fc0e6;font-weight:700}
+.cover h1{font-size:56px;line-height:1.2;margin:14px 0 18px}
+.cover .sub{font-size:22px;color:#d6e3f2;max-width:900px}
+.cover .toc{margin-top:48px;display:flex;gap:24px}
+.cover .toc div{border-top:3px solid #9fc0e6;padding-top:10px;width:420px;font-size:16px;color:#d6e3f2;line-height:1.6}
+.cover .toc b{color:#fff;font-size:18px;display:block}
+.cover .hint{position:absolute;bottom:28px;left:96px;font-size:13px;color:#9fc0e6}
+/* steps */
+.steps{display:flex;gap:8px}
+.step{flex:1;background:var(--blue-soft);border-top:4px solid var(--blue);padding:12px 10px;border-radius:0 0 8px 8px;font-size:14.5px;line-height:1.45}
+.step .n{font-size:24px;font-weight:800;color:var(--blue)}
+.step .h{font-weight:700;color:var(--navy);margin:2px 0 4px;font-size:16px}
+.step.hl{background:var(--navy);color:#fff}.step.hl .h,.step.hl .n{color:#fff}
+/* tree */
+.tree{display:flex;flex-direction:column;align-items:center;gap:0;font-size:14px}
+.tree .node{background:#fff;border:2px solid var(--navy);border-radius:8px;padding:8px 8px;font-weight:700;color:var(--navy);text-align:center}
+.tree .node.root{background:var(--navy);color:#fff}
+.tree .vline{width:2px;height:16px;background:var(--navy)}
+.tree .branches{display:flex;gap:12px;position:relative;padding-top:16px}
+.tree .branches:before{content:"";position:absolute;top:0;left:25%;right:25%;height:2px;background:var(--navy)}
+.tree .branch{display:flex;flex-direction:column;align-items:stretch;position:relative;width:160px}
+.tree .branch .node{width:100%}
+.tree .branch:before{left:50%;margin-left:-1px}
+.tree .branch:before{content:"";position:absolute;top:-16px;width:2px;height:16px;background:var(--navy)}
+.tree2{font-size:14px}
+.tree2 .node{background:#fff;border:2px solid var(--navy);border-radius:8px;padding:7px 12px;font-weight:700;color:var(--navy)}
+.tree2 .node.root{background:var(--navy);color:#fff;display:inline-block}
+.tree2 .kids{margin:0 0 0 18px;border-left:2px solid var(--navy);padding:10px 0 0 14px;display:flex;flex-direction:column;gap:8px}
+.roadmap{display:flex;gap:10px}
+.roadmap div{flex:1;border:2px solid var(--blue);border-radius:10px;padding:10px 12px;font-size:15px}
+.roadmap b{display:block;font-size:17px}
+.pill{display:inline-block;background:var(--blue-soft);color:var(--blue);border-radius:999px;padding:1px 10px;font-size:13px;font-weight:700}
+/* nav */
+#nav{position:fixed;right:16px;bottom:12px;display:flex;gap:6px;z-index:5}
+#nav button{font:inherit;font-size:13px;border:1px solid var(--line);background:#fff;color:var(--navy);border-radius:6px;padding:4px 10px;cursor:pointer;opacity:.75}
+#nav button:hover{opacity:1}
+@media print{
+  @page{size:1280px 720px;margin:0}
+  html,body{background:#fff}
+  #viewport{position:static;display:block}
+  #deck{transform:none!important;width:auto;height:auto}
+  .slide{position:relative;display:flex!important;width:1280px;height:720px;box-shadow:none;page-break-after:always;break-after:page}
+  .answer{display:flex!important}.reveal-btn{display:none!important}
+  #nav{display:none}
+}
+</style>
+</head>
+<body>
+<div id="viewport"><div id="deck">
+
+<!-- P1 -->
+<section class="slide cover">
+  <div class="kicker">CASE INTERVIEW 101</div>
+  <h1>Case Interview<br>入門與實作</h1>
+  <div class="sub">搞懂 case interview 在考什麼，再陪你走完一題官方練習題</div>
+  <div class="toc">
+    <div><b>Part 1　入門</b>什麼是 case interview、7 個步驟、6 種題型、題目裡的小題、新手心法</div>
+    <div><b>Part 2　實操</b>開一家咖啡店：從釐清問題走到提出建議</div>
+  </div>
+  <div class="hint">← → 換頁　｜　遇到「🤔 先想再看」，想好了再按 → 或點按鈕看答案</div>
+</section>
+
+<!-- P2 -->
+<section class="slide">
+  <div class="tag">PART 1　入門</div>
+  <h2>Case interview 考的不是標準答案，而是你怎麼想</h2>
+  <div class="body">
+    <div class="cols">
+      <div class="side" style="flex:1">
+        <div><b>誰在用</b><br>管理顧問公司（例如 McKinsey、Bain，專門幫企業解決經營問題）面試時常用的題目形式。</div>
+        <div><b>是什麼</b><br>30–45 分鐘，面試官給你一個<b>假想的商業問題</b>，你和面試官<b>一起</b>討論出建議。</div>
+        <div><b>題目長這樣</b>
+          <ul class="dots">
+            <li>Walmart 要如何提升獲利？</li>
+            <li>Nike 要如何提高顧客回購？</li>
+            <li>Apple 新手機該怎麼定價？</li>
+          </ul>
+        </div>
+      </div>
+      <div class="main" style="flex:1.3">
+        <table>
+          <tr><th>考 5 項能力</th><th>面試官在看什麼</th></tr>
+          <tr><td><b>結構化思考</b></td><td>能不能把複雜問題拆得清楚、有條理</td></tr>
+          <tr><td><b>分析解題</b></td><td>能不能從資料中得出正確結論</td></tr>
+          <tr><td><b>商業敏感度</b></td><td>懂不懂商業基本面、判斷合不合理</td></tr>
+          <tr><td><b>溝通</b></td><td>說得清楚、精簡</td></tr>
+          <tr><td><b>文化適配</b></td><td>適不適合這家公司</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+  <div class="source">Source: HackingTheCaseInterview.com; McKinsey &amp; Company</div>
+</section>
+
+<!-- P3 -->
+<section class="slide">
+  <div class="tag">PART 1　入門</div>
+  <h2>每場 case 都走同樣 7 步：先結構、再計算、最後給建議</h2>
+  <div class="body">
+    <div class="steps">
+      <div class="step"><div class="n">1</div><div class="h">理解背景</div>邊聽邊筆記，抓住情境、公司、目標</div>
+      <div class="step"><div class="n">2</div><div class="h">釐清問題</div>問 1–3 個問題，確認目標或陌生名詞</div>
+      <div class="step hl"><div class="n">3</div><div class="h">建立框架</div>把大問題拆成小塊，說給面試官聽</div>
+      <div class="step"><div class="n">4</div><div class="h">開始解題</div>決定從框架哪一塊開始</div>
+      <div class="step"><div class="n">5</div><div class="h">量化題</div>需要計算的題目：估算、損益平衡、讀圖表</div>
+      <div class="step"><div class="n">6</div><div class="h">質化題</div>不用計算、靠思考判斷的題目：腦力激盪</div>
+      <div class="step"><div class="n">7</div><div class="h">提出建議</div>結論＋理由＋下一步</div>
+    </div>
+    <div class="cols" style="flex:0 0 auto">
+      <div class="note" style="flex:1"><span class="label">📌 框架（framework）</span><br>把大問題拆成幾個小塊的思考架構。好的框架要 <b>MECE</b>：各部分<b>彼此不重疊</b>、加起來<b>沒有遺漏</b>。</div>
+      <div class="note" style="flex:1"><span class="label">📌 兩種進行方式</span><br><b>Interviewer-led</b>：面試官一題一題指定下一步<br><b>Candidate-led</b>：你自己決定下一步要分析什麼</div>
+    </div>
+  </div>
+  <div class="source">Source: HackingTheCaseInterview.com</div>
+</section>
+<!-- P4 -->
+<section class="slide">
+  <div class="tag">PART 1　入門｜6 種題型（1/2）</div>
+  <h2>題型 1–3：都在處理「怎麼賺更多錢」</h2>
+  <div class="body">
+    <table>
+      <tr><th style="width:16%">題型</th><th style="width:16%">客戶在問</th><th>怎麼拆</th><th style="width:30%">題目例</th></tr>
+      <tr><td><b>Profitability</b><br>獲利</td><td>利潤為什麼下滑？</td><td>先看是營收掉了還是成本漲了 → 從顧客、競爭者、市場趨勢找原因 → 提出改善</td><td>一家女裝品牌營收連續 5 年下滑，問題出在哪？</td></tr>
+      <tr><td><b>Growth Strategy</b><br>成長</td><td>怎麼成長最好？</td><td>自己長（靠既有或新的營收來源）vs. 向外擴張（收購、合作）</td><td>一家公司想擴大業務，該自己開發新產品，還是收購別家公司？</td></tr>
+      <tr><td><b>Pricing</b><br>定價</td><td>該賣多少錢？</td><td>成本是價格下限、顧客最多願意付的價格是上限，再參考競爭者的價格</td><td>Apple 新手機該怎麼定價？</td></tr>
+    </table>
+    <div class="note"><span class="label">📌 利潤 = 營收 − 成本</span>營收是賣東西收進來的錢，成本是做生意花出去的錢。</div>
+  </div>
+  <div class="source">Source: HackingTheCaseInterview.com; Bain &amp; Company</div>
+</section>
+<!-- P5 -->
+<section class="slide">
+  <div class="tag">PART 1　入門｜6 種題型（2/2）</div>
+  <h2>題型 4–6：都在回答「要不要做這件事」</h2>
+  <div class="body">
+    <table>
+      <tr><th style="width:16%">題型</th><th style="width:16%">客戶在問</th><th>怎麼拆</th><th style="width:31%">題目例</th></tr>
+      <tr><td><b>Market Entry</b><br>市場進入</td><td>要不要進這個市場？</td><td>市場夠不夠大、好不好賺；競爭者多不多；公司有沒有能力；預期能賺多少</td><td>朋友想在劍橋開一家咖啡店，該開嗎？<br><span class="pill">Part 2 的實操題</span></td></tr>
+      <tr><td><b>New Product</b><br>新產品</td><td>要不要推這個產品？</td><td>市場、產品有沒有比競爭者好、公司有沒有能力、預期能賺多少</td><td>一家大型飲料公司，該不該推出低糖運動飲料？</td></tr>
+      <tr><td><b>M&amp;A</b><br>併購</td><td>要不要買下這家公司？</td><td>市場、要買的公司體質、綜效與風險、財務影響</td><td>一家公司該不該收購另一家公司？</td></tr>
+    </table>
+    <div class="cols" style="flex:0 0 auto">
+      <div class="note" style="flex:1"><span class="label">📌 綜效</span>兩家公司合在一起後，比各自經營多出來的好處（1 + 1 &gt; 2）。</div>
+      <div class="note" style="flex:1"><span class="label">📌 題型只是起點</span>要仔細聽題目，給<b>量身打造</b>的答案，不要硬套。</div>
+    </div>
+  </div>
+  <div class="source">Source: HackingTheCaseInterview.com; McKinsey &amp; Company; Bain &amp; Company</div>
+</section>
+<!-- P6 -->
+<section class="slide">
+  <div class="tag">PART 1　入門</div>
+  <h2>題型之外，過程中還會被考 5 種小題</h2>
+  <div class="body">
+    <table>
+      <tr><th style="width:12%">類別</th><th style="width:22%">小題</th><th>例子</th></tr>
+      <tr><td>量化</td><td><b>市場規模估算</b></td><td>劍橋居民一年在咖啡店買多少杯咖啡？<span class="pill">Part 2 會做</span></td></tr>
+      <tr><td>量化</td><td><b>損益平衡</b></td><td>咖啡店第一年要賣幾杯才不賠錢？<span class="pill">Part 2 會做</span></td></tr>
+      <tr><td>量化</td><td><b>圖表判讀</b></td><td>從問卷結果看出哪個地區最不願意使用新服務</td></tr>
+      <tr><td>質化</td><td><b>腦力激盪</b></td><td>新飲料上市後，要怎麼搶到顧客？</td></tr>
+      <tr><td>質化</td><td><b>商業判斷</b></td><td>你覺得朋友該開這家咖啡店嗎？<span class="pill">Part 2 會做</span></td></tr>
+    </table>
+    <div class="cols" style="flex:0 0 auto">
+      <div class="note" style="flex:1"><span class="label">📌 損益平衡</span>營收剛好等於成本、不賺也不賠的那個點。</div>
+      <div class="note" style="flex:1"><span class="label">📌</span><b>題型</b>是「整題在問什麼」，<b>小題</b>是「過程中會用到的題目形式」。</div>
+    </div>
+  </div>
+  <div class="source">Source: HackingTheCaseInterview.com; McKinsey &amp; Company; Bain &amp; Company</div>
+</section>
+<!-- P7 -->
+<section class="slide">
+  <div class="tag">PART 1　入門</div>
+  <h2>新手最常輸在兩件事：沒確認問題、沒說 so what</h2>
+  <div class="body">
+    <table>
+      <tr><th style="width:8%">#</th><th style="width:30%">心法</th><th>為什麼</th></tr>
+      <tr><td class="num">1</td><td><b>先確認問題</b></td><td>答錯問題是最快失敗的方式</td></tr>
+      <tr><td class="num">2</td><td><b>先建結構再算數</b></td><td>避免算了用不到的數字</td></tr>
+      <tr><td class="num">3</td><td><b>算的時候說出來</b></td><td>比較不會出錯，面試官也跟得上</td></tr>
+      <tr><td class="num">4</td><td><b>每一步都問 so what</b></td><td>so what＝「所以呢？」：這個發現對客戶的決定代表什麼？</td></tr>
+      <tr><td class="num">5</td><td><b>建議要堅定</b></td><td>選一個，給出理由，不要搖擺</td></tr>
+    </table>
+    <div class="big" style="color:var(--blue);font-weight:700">→ 接下來用一題 Bain 的官方練習題，把這 5 個心法走一次。</div>
+  </div>
+  <div class="source">Source: HackingTheCaseInterview.com</div>
+</section>
+
+<!-- P8 -->
+<section class="slide">
+  <div class="tag">PART 2　實操｜Bain Coffee Shop Co.</div>
+  <h2>實操：朋友想在劍橋開咖啡店，這是好主意嗎？</h2>
+  <div class="body">
+    <div class="cols" style="flex:0 0 auto">
+      <div class="main"><div><b>題目</b>　Bain 官方練習題「Coffee Shop Co.」</div><div><b>案情</b>　你和大學老朋友吃午餐。她想在英國劍橋（大學城，離倫敦約 1.5 小時）開一家咖啡店，覺得有潛力，想聽你的意見。</div></div>
+      <div class="side"><div><b>角色</b>　🟦 面試官扮演這位朋友<br>　　　🟩 候選人就是你<br><b>題型</b>　<span class="pill">市場進入</span> <span class="pill">損益平衡</span></div></div>
+    </div>
+    <div class="roadmap">
+      <div><span class="pill">P9–P11｜步驟 1–3</span><b>① 釐清與框架</b>確認目標、搭出框架</div>
+      <div><span class="pill">P12–P13｜步驟 4–5</span><b>② 市場規模</b>劍橋一年買多少杯？</div>
+      <div><span class="pill">P14–P15｜步驟 5</span><b>③ 損益平衡</b>要賣幾杯才打平？</div>
+      <div><span class="pill">P16–P17｜步驟 6–7</span><b>④ 建議</b>該不該開？</div>
+    </div>
+    <div class="note"><span class="label">📌</span>遇到「🤔 先想再看」的地方，先停下來自己想，再看答案。</div>
+  </div>
+  <div class="source">Source: Bain &amp; Company, Coffee Shop Co.</div>
+</section>
+
+<!-- P9 -->
+<section class="slide">
+  <div class="tag">PART 2　實操｜① 釐清與框架</div>
+  <h2>先別急著回答：確認目標，再要 1–2 分鐘整理思路</h2>
+  <div class="body">
+    <div class="cols">
+      <div class="main chat">
+        <div class="msg int"><div class="who">面試官 Interviewer</div><div class="en">I'm thinking of opening a coffee shop here in Cambridge. I see potential, but is it a good idea? What do you think?</div><div class="zh">我在考慮在劍橋開一家咖啡店，覺得有潛力，但這是個好主意嗎？你覺得呢？</div></div>
+        <div class="msg cand"><div class="who">候選人 Candidate</div><div class="en">Before I answer — when you say "a good idea," do you mean whether it can make money, or how quickly you'd earn back your investment?</div><div class="zh">回答之前我想先確認：你說的「好主意」，是指能不能賺錢，還是多快能回本？</div></div>
+        <div class="msg int"><div class="who">面試官 Interviewer</div><div class="en">That's all the information I have for now. How would you approach it?</div><div class="zh">目前我只知道這些。你會怎麼思考這個問題？</div></div>
+        <div class="msg cand"><div class="who">候選人 Candidate</div><div class="en">Let me take a minute or two to structure my thoughts.</div><div class="zh">給我一兩分鐘整理一下思路。</div></div>
+      </div>
+      <div class="side">
+        <div class="note"><span class="label">📌 心法 1：先確認問題</span><br>就算面試官沒有給更多資訊，問這一句也讓對方知道你在乎「客戶真正要什麼」。</div>
+        <div class="note"><span class="label">📌 先結構、再開口</span><br>開頭花 1–2 分鐘建立結構，再開始回答。</div>
+        <div class="note"><span class="label">📌 回本</span><br>把一開始投入的錢賺回來。</div>
+      </div>
+    </div>
+  </div>
+  <div class="source">Source: Bain &amp; Company, Coffee Shop Co.</div>
+</section>
+
+<!-- P10 -->
+<section class="slide">
+  <div class="tag">PART 2　實操｜① 釐清與框架</div>
+  <h2>用 3 個問題和一棵 Profit tree 搭出框架</h2>
+  <div class="body">
+    <div class="cols">
+      <div class="main chat">
+        <div class="msg cand"><div class="who">候選人 Candidate</div><div class="en">I'd look at three questions: How big is the opportunity? How much does it cost to open a shop? And what's the go-to-market strategy?</div><div class="zh">我會看三個問題：機會有多大？開一家店要花多少錢？要用什麼策略進入市場？</div></div>
+        <div class="msg cand"><div class="who">候選人 Candidate</div><div class="en">To connect them, I'll use a profit tree: profit equals revenue minus cost.</div><div class="zh">為了把它們串起來，我會用一棵 profit tree：利潤 = 營收 − 成本。</div></div>
+        <div class="msg int"><div class="who">面試官 Interviewer</div><div class="en">I like this. I'm especially curious how big the market is, so I know how much coffee I could sell.</div><div class="zh">我很喜歡這個框架。我特別想知道市場有多大，才知道能賣多少咖啡。</div></div>
+      </div>
+      <div class="side" style="justify-content:flex-start">
+        <div class="tree2">
+          <div class="node root">Profit = Revenue − Cost</div>
+          <div class="kids">
+            <div class="node">Revenue = Quantity × Price</div>
+            <div class="node">Cost = Fixed Cost + Variable Cost × Quantity</div>
+          </div>
+        </div>
+        <div class="note" style="font-size:14px;line-height:1.5"><span class="label">📌 名詞小抄</span><br>Revenue 營收｜Cost 成本｜Quantity 賣出數量｜Price 售價<br><b>Fixed Cost 固定成本</b>：不管賣多少都要付，例如租金<br><b>Variable Cost 變動成本</b>：每多賣一杯就多一份，例如咖啡豆<br><b>Go-to-market</b>：進入市場、搶到客人的策略</div>
+      </div>
+    </div>
+  </div>
+  <div class="source">Source: Bain &amp; Company, Coffee Shop Co.</div>
+</section>
+
+<!-- P11 -->
+<section class="slide">
+  <div class="tag">PART 2　實操｜① 釐清與框架</div>
+  <h2>Profit tree 讓每個分支都接得到後面的計算</h2>
+  <div class="body">
+    <div><b>為什麼 MECE</b>　營收和成本不重疊，加起來剛好是利潤。</div>
+    <table>
+      <tr><th style="width:32%">分支</th><th>之後會用在</th></tr>
+      <tr><td><b>Quantity</b></td><td>② 市場規模：能賣幾杯？</td></tr>
+      <tr><td><b>Price、Variable Cost</b></td><td>③ 損益平衡：每杯賺多少？</td></tr>
+      <tr><td><b>Fixed Cost</b></td><td>③ 損益平衡：要賣幾杯才能把固定成本賺回來？</td></tr>
+    </table>
+    <div class="note"><span class="label">📌 開店題要多問一句「進入策略」</span>算得出要賣幾杯，不代表搶得到這些客人。這一點會在 P17 的 better answer 再出現。</div>
+  </div>
+  <div class="source">Source: Bain &amp; Company, Coffee Shop Co.; HackingTheCaseInterview.com</div>
+</section>
+
+<!-- P12 -->
+<section class="slide">
+  <div class="tag">PART 2　實操｜② 市場規模</div>
+  <h2 data-q="估市場規模，你會從哪裡開始？">估市場規模有兩條路：top-down 與 bottom-up</h2>
+  <div class="body">
+    <div class="cols">
+      <div class="main chat" style="flex:3">
+        <div class="msg int"><div class="who">面試官 Interviewer</div><div class="en">The market probably includes commuters and visitors, but for now, let's focus on Cambridge residents only. How would you estimate the market size?</div><div class="zh">市場可能還包括通勤族和觀光客，不過我們先只看劍橋居民。你會怎麼估算市場規模？</div></div>
+        <div class="think">
+          <div class="q"><span class="t">🤔 先想再看</span>你會用什麼方法估算？有哪兩種常見做法？</div>
+          <button class="reveal-btn">想好了，看答案</button>
+          <div class="answer">
+            <div class="msg cand"><div class="who">候選人 Candidate</div><div class="en">There are two ways. Top-down: start from a big number, like the total population, and narrow it down. Bottom-up: start from a small number, like cups per person per day, and scale it up.</div><div class="zh">有兩種做法。Top-down：從大數字（例如總人口）開始，一層一層縮小。Bottom-up：從小數字（例如每人每天喝幾杯）開始，一層一層放大。</div></div>
+            <div class="msg int"><div class="who">面試官 Interviewer</div><div class="en">Let's go with your framework. Assume Cambridge has 100,000 people, and a coffee drinker has one cup a day on average.</div><div class="zh">就用你的框架來估吧。假設劍橋有 10 萬人，會喝咖啡的人平均一天喝 1 杯。</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="side">
+        <div class="note"><span class="label">📌 估算沒有標準答案</span><br>Bain 強調估算沒有「對」或「錯」，假設合理、說得出理由就好。</div>
+      </div>
+    </div>
+  </div>
+  <div class="source">Source: Bain &amp; Company, Coffee Shop Co.</div>
+</section>
+
+<!-- P13 -->
+<section class="slide">
+  <div class="tag">PART 2　實操｜② 市場規模</div>
+  <h2 data-q="只算居民，劍橋一年在咖啡店買多少杯？">只算居民，劍橋一年在咖啡店買的咖啡約 700 萬杯</h2>
+  <div class="body">
+    <div class="cols">
+      <div class="main">
+        <div class="think">
+          <div class="q"><span class="t">🤔 先想再看</span>劍橋 10 萬人、會喝咖啡的人平均一天 1 杯。你會怎麼一層一層縮小到「在咖啡店買的杯數」？試著自己列出假設。</div>
+          <button class="reveal-btn">想好了，看答案</button>
+          <div class="answer">
+            <div class="msg cand" style="max-width:100%"><div class="who">候選人 Candidate</div><div class="en">I'll go top-down and talk through each step. So the market is about 7 million cups a year.</div><div class="zh">我用 top-down，一步一步說。所以市場一年大約 700 萬杯。</div></div>
+            <table>
+              <tr><th>步驟</th><th>假設</th><th class="num">結果</th></tr>
+              <tr><td>劍橋人口</td><td>——</td><td class="num">100,000 人</td></tr>
+              <tr><td>成人</td><td>80%</td><td class="num">80,000 人</td></tr>
+              <tr><td>喝咖啡的人</td><td>50%</td><td class="num">40,000 人</td></tr>
+              <tr><td>每天杯數</td><td>每人 1 杯</td><td class="num">40,000 杯</td></tr>
+              <tr><td>在咖啡店買的</td><td>50%（另一半在家自己泡）</td><td class="num">20,000 杯／天</td></tr>
+              <tr class="total"><td>一年</td><td>約 350 天</td><td class="num">7,000,000 杯／年</td></tr>
+            </table>
+          </div>
+        </div>
+      </div>
+      <div class="side">
+        <div class="note"><span class="label">📌 一年用 350 天</span><br>而不是 365 天：扣掉假日，也比較好算。</div>
+        <div class="note"><span class="label">📌 「1 杯」是誰的平均？</span><br>是<b>會喝咖啡的人</b>的平均，不是 10 萬人都喝，所以要先篩出成人和喝咖啡的人，再乘以 1 杯。</div>
+      </div>
+    </div>
+  </div>
+  <div class="source">Source: Bain &amp; Company, Coffee Shop Co.</div>
+</section>
+
+<!-- P14 -->
+<section class="slide">
+  <div class="tag">PART 2　實操｜③ 損益平衡</div>
+  <h2 data-q="第一年要賣幾杯才能打平？">第一年要賣 204,675 杯才能打平</h2>
+  <div class="body">
+    <div class="cols">
+      <div class="main chat">
+        <div class="msg int"><div class="who">面試官 Interviewer</div><div class="en">Now that we have the market size, how much coffee would I need to sell to break even in the first year? Here's what I know: £3 per coffee, £245,610 to open the shop, £163,740 a year to run it, and £1 cost per cup.</div><div class="zh">有了市場規模，我第一年要賣多少杯才能打平？我知道的是：每杯賣 £3、開店要 £245,610、每年營運成本 £163,740、每杯成本 £1。</div></div>
+        <div class="think">
+          <div class="q"><span class="t">🤔 先想再看</span>先把成本分成固定和變動，再列出損益平衡的算式。</div>
+          <button class="reveal-btn">想好了，看答案</button>
+          <div class="answer">
+            <div class="msg cand"><div class="who">候選人 Candidate</div><div class="en">Fixed costs are the opening cost plus the yearly running cost. The variable cost is £1 per cup. Break-even means revenue minus cost equals zero — so you'd need to sell 204,675 cups in the first year.</div><div class="zh">固定成本是開店成本加上每年營運成本，變動成本是每杯 £1。損益平衡就是營收減成本等於零，所以第一年要賣 204,675 杯才能打平。</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="side">
+        <div class="think" style="border:0;padding:0;background:none" data-follow="1">
+          <div class="answer" style="margin-top:0">
+<pre class="calc">3Q − (163,740 + 245,610 + 1Q) = 0
+2Q − 409,350 = 0
+Q = 204,675 杯</pre>
+          </div>
+        </div>
+        <div class="note"><span class="label">📌 符號</span><br>£＝英鎊；Q＝第一年要賣的杯數。</div>
+      </div>
+    </div>
+  </div>
+  <div class="source">Source: Bain &amp; Company, Coffee Shop Co.</div>
+</section>
+
+<!-- P15 -->
+<section class="slide">
+  <div class="tag">PART 2　實操｜③ 損益平衡</div>
+  <h2>損益平衡只要約 3% 市占，但開店成本全算在第一年</h2>
+  <div class="body">
+    <div class="cols">
+      <div class="main">
+        <div><b>公式</b>　損益平衡量 = 固定成本 ÷（售價 − 每杯變動成本）<br>　　　　= £409,350 ÷ £2 = <b>204,675 杯</b></div>
+        <div><b>換成市占</b>　204,675 ÷ 7,000,000 ≈ <b>3%</b></div>
+        <div class="note"><span class="label">📌 市占</span>你賣的量，占整個市場的比例。</div>
+      </div>
+      <div class="side">
+        <div class="note"><span class="label warn">⚠️ 陷阱</span><br>£245,610 開店成本是<b>一次性</b>的，這裡全部算進第一年，所以「第一年打平」門檻偏高。要看好幾年，應改算<b>回收期</b>（多久能把投入的錢賺回來）。</div>
+        <div class="note"><span class="label">📌 3% 算高還是低？</span><br>要看市場上有沒有難以撼動的大品牌，P17 會再談。</div>
+      </div>
+    </div>
+  </div>
+  <div class="source">Source: Bain &amp; Company, Coffee Shop Co.</div>
+</section>
+<!-- P16 -->
+<section class="slide">
+  <div class="tag">PART 2　實操｜④ 建議</div>
+  <h2 data-q="算完之後，你會建議她開店嗎？">Good answer：只要約 3% 市占就能打平，所以建議開店</h2>
+  <div class="body">
+    <div class="cols">
+      <div class="main chat">
+        <div class="msg int"><div class="who">面試官 Interviewer</div><div class="en">After running the numbers, do you think it's reasonable for me to open the coffee shop?</div><div class="zh">算完之後，你覺得我開這家咖啡店合理嗎？</div></div>
+        <div class="think">
+          <div class="q"><span class="t">🤔 先想再看</span>用一句話給出建議，並附上數字理由。</div>
+          <button class="reveal-btn">想好了，看答案</button>
+          <div class="answer">
+            <div class="msg cand"><div class="who">候選人 Candidate</div><div class="en">Yes. The market is about 7 million cups a year, and you only need 204,675 cups to break even — roughly 3% of the market. Breaking even is achievable.</div><div class="zh">可以開。市場一年約 700 萬杯，你只要賣 204,675 杯就能打平，大約是 3% 的市占，做得到。</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="side">
+        <div class="note"><span class="label">📌 Good answer</span><br>Bain 用來示範「基本上合格的回答」。條件：有<b>結論</b>、有<b>數字</b>、<b>連回</b>朋友的問題。</div>
+      </div>
+    </div>
+  </div>
+  <div class="source">Source: Bain &amp; Company, Coffee Shop Co.</div>
+</section>
+
+<!-- P17 -->
+<section class="slide">
+  <div class="tag">PART 2　實操｜④ 建議</div>
+  <h2>Better answer：再補上回收時間與競爭風險</h2>
+  <div class="body">
+    <div class="cols">
+      <div class="main chat">
+        <div class="msg cand"><div class="who">候選人 Candidate</div><div class="en">Breaking even is achievable, but I'd want to understand your investment timeline. Depending on how many years you plan to run the shop, it might be hard to recoup the opening cost.</div><div class="zh">打平做得到，但我想先了解你的投資時程。看你打算經營幾年，開店成本不一定回收得了。</div></div>
+        <div class="msg cand"><div class="who">候選人 Candidate</div><div class="en">Before moving forward, I'd also ask: What's your go-to-market strategy? How will you stand out from competitors? Is there a dominant player that makes it hard to win share — or is the market full of smaller shops you could beat?</div><div class="zh">在往下走之前，我還會問：你的進入市場策略是什麼？要怎麼和競爭者做出差異？有沒有很難撼動的龍頭，還是市場上都是一些打得贏的小店？</div></div>
+      </div>
+      <div class="side">
+        <div class="note"><span class="label">📌 Better answer</span><br>Bain 用來示範「更好、會加分的回答」。Good answer 回答「是什麼」；<b>better answer 再補上時間、風險、下一步</b>。</div>
+        <div class="note"><span class="label">📌 回到 P15 的問題</span><br>3% 做不做得到，要看競爭者：有沒有難以撼動的大品牌，還是都是打得贏的小店。</div>
+      </div>
+    </div>
+  </div>
+  <div class="source">Source: Bain &amp; Company, Coffee Shop Co.</div>
+</section>
+
+<!-- P18 -->
+<section class="slide">
+  <div class="tag">收尾</div>
+  <h2>回顧：咖啡店這一題把 7 步驟和 5 個心法都走了一遍</h2>
+  <div class="body">
+    <table>
+      <tr><th style="width:24%">7 步驟</th><th>咖啡店題中的做法</th><th style="width:24%">用到的心法</th></tr>
+      <tr><td><b>理解背景、釐清問題</b></td><td>確認「好主意」指什麼，再要 1–2 分鐘整理</td><td>先確認問題</td></tr>
+      <tr><td><b>建立框架</b></td><td>3 個問題＋Profit tree</td><td>先建結構再算數</td></tr>
+      <tr><td><b>量化題</b></td><td>市場 700 萬杯、打平 204,675 杯</td><td>算的時候說出來</td></tr>
+      <tr><td><b>質化題、提出建議</b></td><td>約 3% 市占 → 建議開店；補上回收期與競爭</td><td>so what、建議要堅定</td></tr>
+    </table>
+  </div>
+  <div class="source">Source: HackingTheCaseInterview.com; Bain &amp; Company, Coffee Shop Co.</div>
+</section>
+
+<!-- P19 -->
+<section class="slide">
+  <div class="tag">收尾</div>
+  <h2>下一步：由淺入深，再練 3 題官方練習題</h2>
+  <div class="body">
+    <table>
+      <tr><th style="width:7%">順序</th><th style="width:22%">題目</th><th>情境</th><th style="width:30%">練什麼</th></tr>
+      <tr><td class="num">1</td><td><b>Bain：Coffee Shop Co.</b></td><td>今天這題</td><td>不看答案自己再做一次</td></tr>
+      <tr><td class="num">2</td><td><b>McKinsey：Electro-Light</b></td><td>美國大型飲料公司評估要不要推出低糖運動飲料</td><td>新產品框架、損益平衡換算市占、讀圓餅圖</td></tr>
+      <tr><td class="num">3</td><td><b>Bain：FashionCo.</b></td><td>女裝品牌營收連續 5 年下滑，要找原因並比較兩個促銷方案</td><td>找營收下滑的原因、評估方案優缺點、計算</td></tr>
+      <tr><td class="num">4</td><td><b>McKinsey：Diconsa</b></td><td>用墨西哥政府經營的鄉村商店，幫偏鄉居民領補助、使用基本金融服務</td><td>從多方角度建立框架、分群估算、讀問卷與資料表</td></tr>
+    </table>
+    <div class="cols" style="flex:0 0 auto">
+      <div class="note" style="flex:1"><span class="label">📌 去哪裡找</span>這 4 題都可以在 McKinsey、Bain 的官網找到。</div>
+      <div class="note" style="flex:1"><span class="label">📌 關於 AI</span>練習時可以請 AI 解釋概念、陪你練題；但面試中用 AI 即時生成答案是<b>不允許</b>的（McKinsey 官方規範）。</div>
+    </div>
+  </div>
+  <div class="source">Source: McKinsey &amp; Company; Bain &amp; Company</div>
+</section>
+</div></div>
+<div id="nav"><button id="prev" aria-label="上一頁">←</button><button id="next" aria-label="下一頁">→</button></div>
+
+<script>
+(function(){
+  var deck=document.getElementById('deck');
+  var slides=[].slice.call(document.querySelectorAll('.slide'));
+  var i=0;
+  function fit(){
+    var s=Math.min(window.innerWidth/1280, window.innerHeight/720);
+    deck.style.transform='scale('+s+')';
+  }
+  function show(n){
+    i=Math.max(0,Math.min(slides.length-1,n));
+    slides.forEach(function(el,k){el.classList.toggle('active',k===i)});
+    try{history.replaceState(null,'','#'+(i+1))}catch(e){}
+  }
+  function openThinks(slide){
+    slide.querySelectorAll('.think').forEach(function(t){t.classList.add('open')});
+    var h=slide.querySelector('h2[data-q]');
+    if(h&&h.dataset.a){h.textContent=h.dataset.a;}
+  }
+  document.querySelectorAll('h2[data-q]').forEach(function(h){
+    h.dataset.a=h.textContent; h.textContent=h.dataset.q;
+  });
+  window.addEventListener('beforeprint',function(){slides.forEach(openThinks)});
+  function pending(slide){
+    return slide.querySelector('.think:not(.open):not([data-follow])');
+  }
+  function next(){
+    var s=slides[i];
+    if(pending(s)){openThinks(s);return;}
+    show(i+1);
+  }
+  function prev(){show(i-1)}
+  document.querySelectorAll('.reveal-btn').forEach(function(b){
+    b.addEventListener('click',function(){openThinks(b.closest('.slide'))});
+  });
+  document.getElementById('next').addEventListener('click',next);
+  document.getElementById('prev').addEventListener('click',prev);
+  document.addEventListener('keydown',function(e){
+    if(['ArrowRight','PageDown',' ','Enter'].indexOf(e.key)>=0){e.preventDefault();next();}
+    else if(['ArrowLeft','PageUp','Backspace'].indexOf(e.key)>=0){e.preventDefault();prev();}
+    else if(e.key==='Home'){show(0)}
+    else if(e.key==='End'){show(slides.length-1)}
+  });
+  window.addEventListener('resize',fit);
+  fit();
+  var h=parseInt((location.hash||'').slice(1),10);
+  show(isNaN(h)?0:h-1);
+})();
+</script>
+</body>
+</html>

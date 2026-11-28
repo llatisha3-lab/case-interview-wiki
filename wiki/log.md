@@ -126,3 +126,9 @@ type: log
 - record.md 新增「讀者設定」：完全沒聽過 case interview、看不到 wiki、其他官方題只在最後練習清單出現、題型配一句題目例、保留 Source
 - 新 outline.md（19 頁）：P2 介紹顧問公司；P4–P6 改用一句題目例；刪除 P15、P17 的跨案例對照；P19 每題附情境；附 ③-1 讀者視角自查（全部通過）
 - 狀態：等待使用者確認大綱
+
+## [2026-11-28] output | Case Interview 入門與實作投影片 2nd：文字稿與 HTML
+- 大綱 2nd 經使用者確認；風格沿用 1st test 設定
+- 新增：script.md（2nd）、case-interview-intro.html（2nd）；1st test 版本保留為 *_1st-test
+- ⑥ 核對：A 正確性（數字、頁數、Source）與 B 讀者視角（禁用詞 0 筆、其他案例只在 P19、術語皆有解釋）通過；修正 P10 profit tree 超出欄位
+- 狀態：等待使用者 ⑧ 試看
