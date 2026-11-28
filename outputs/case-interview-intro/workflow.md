@@ -62,7 +62,7 @@ flowchart TD
 | ② 製作流程圖 | 需求摘要 | `workflow.md` | ✅ 本檔 |
 | ③ 撰寫大綱 | 素材清單 | `outline.md`：15–20 頁的標題、重點、引用頁面 | ✅ 19 頁 |
 | ⏸ 確認大綱 | `outline.md` | 使用者回饋 | ✅ 2026-11-28 通過 |
-| ⏸ 確認風格 | 大綱、需求摘要 | 風格決定（寫進本檔「風格設定」） | ⏳ 進行中。放在文字稿之前，因為對話語氣會影響 ④，視覺與互動會影響 ⑤ |
+| ⏸ 確認風格 | 大綱、需求摘要 | 風格決定（寫進本檔「風格設定」） | ✅ 2026-11-28 確認。放在文字稿之前，因為對話語氣會影響 ④，視覺與互動會影響 ⑤ |
 | ④ 撰寫文字稿 | 確認後的大綱、wiki 頁面 | `script.md`：每頁完整文字與模擬對話 | |
 | ⑤ 製作 HTML | `script.md` | `case-interview-intro.html` | |
 | ⑥ 核對 | HTML、wiki | 核對結果；有錯就回到 ④ | |
@@ -80,9 +80,19 @@ flowchart TD
 | Coffee Shop 實操（模擬對話） | 9–11 | [Coffee Shop](../../wiki/sources/2026-11-28_bain_coffee-shop-case.md)、[Market Sizing](../../wiki/concepts/market-sizing.md)、[Breakeven](../../wiki/concepts/breakeven-analysis.md)、[Synthesis 與建議](../../wiki/concepts/synthesis-and-recommendation.md) |
 | 總結與下一步 | 1 | [Synthesis 與建議](../../wiki/concepts/synthesis-and-recommendation.md)、[McKinsey 面試流程](../../wiki/concepts/mckinsey-interview-process.md) |
 
-## 風格設定（⏸ 確認風格後填入）
+## 風格設定（2026-11-28 確認）
 
-_待確認。_
+| 項目 | 決定 | 影響步驟 |
+|---|---|---|
+| 視覺風格 | 顧問簡報風：白底、深藍主色、每頁一句結論式標題（action title） | ⑤ |
+| 對話呈現 | 聊天氣泡：面試官靠左、候選人靠右；📌 說明框放右側或下方 | ⑤ |
+| 對話語氣 | 中英對照：氣泡內英文在上、中文在下 | ④ |
+| 中英範圍 | 只有對話中英對照；其他頁面中文為主、保留英文術語 | ④ |
+| 互動 | 先想再看：關鍵題目先停住，讀者想好再點開答案 | ④ ⑤ |
+| 引用呈現 | 頁尾小字 Source: 註腳，寫原始來源名稱（如 Bain, Coffee Shop Co.） | ⑤ |
+| 其他 | 單一 HTML 檔、方向鍵換頁、離線可開 | ⑤ |
+
+**「先想再看」預計放在**：P12 選估算方法、P13 市場規模計算、P14 損益平衡列式、P16 該不該開店（在 script.md 中標出）。
 
 ## 製作規則
 - 投影片中的數字與說法都要來自 wiki；模擬對話中的台詞可以改寫，但數字、假設與官方答案不能改。
