@@ -15,13 +15,22 @@
 1128 LLM wiki/
 ├── CLAUDE.md
 ├── raw/                 # 來源原文
-└── wiki/
-    ├── index.md         # 內容目錄
-    ├── log.md           # 時間序紀錄（只增不改）
-    ├── frameworks/      # 解題框架
-    ├── concepts/        # 概念與技巧
-    └── sources/         # 每份來源一頁摘要
+├── wiki/
+│   ├── index.md         # 內容目錄
+│   ├── log.md           # 時間序紀錄（只增不改）
+│   ├── frameworks/      # 解題框架
+│   ├── concepts/        # 概念與技巧
+│   └── sources/         # 每份來源一頁摘要
+└── outputs/             # 用 wiki 產出的成品（投影片、報告等）
 ```
+
+## outputs/：成品
+
+- 用 wiki 內容產出給別人看的成品，例如投影片、講義。**wiki 是素材，outputs 是成品**，兩者分開。
+- 每個成品一個子資料夾，以英文小寫、`-` 連接命名，例如 `outputs/case-interview-intro/`。
+- 子資料夾內通常包含：`workflow.md`（製作流程圖）、`outline.md`（大綱）、`script.md`（每頁文字稿）、成品檔（如 `.html`）。
+- 成品中的數字與說法必須來自 wiki，並標註引用的 wiki 頁面；wiki 沒有的內容要先補進 wiki 或明確標示為補充。
+- outputs 不列入 `wiki/index.md`，但製作過程要在 `wiki/log.md` 記錄（動作用 `output`）。
 
 ## raw/：來源原文
 
@@ -112,7 +121,7 @@ sources 頁另加：`raw_file`（raw 檔名）、`publisher`（出版者）、`y
 
 - `index.md`：依 Frameworks / Concepts / Sources 分類，每頁一行：`- [標題](路徑) — 一行摘要（來源數 N）`。每次 ingest 都要更新。
 - `log.md`：只追加不修改。每筆以固定前綴開頭：
-  `## [YYYY-MM-DD] ingest | 來源標題`（動作：`ingest` / `query` / `lint` / `schema`）
+  `## [YYYY-MM-DD] ingest | 來源標題`（動作：`ingest` / `query` / `lint` / `schema` / `output`）
   下方列出新增與修改的頁面。查最近紀錄：`grep "^## \[" wiki/log.md | tail -5`
 
 ## Git

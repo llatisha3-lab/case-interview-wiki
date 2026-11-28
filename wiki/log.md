@@ -57,3 +57,10 @@ type: log
 - raw：2026-11-28_bain_fashionco-case.pdf 以使用者重印的完整版取代（舊版缺建議段落的 better answer；舊版保留在 git 歷史）
 - 更新：sources/2026-11-28_bain_fashionco-case（better answer：風險與下一步）、synthesis-and-recommendation、profitability、index
 - 複查 $50M vs. $75M：官方兩個總額 $1.075B、$1.15B 經逐項重算皆正確，差額為 $75M；試過不算入會費、與原本營收相比等解讀，皆無法得到 $50M → 維持「官方建議文字的差額有誤」，不影響結論
+
+## [2026-11-28] schema | 新增 outputs/
+- CLAUDE.md 新增 outputs/ 規則：成品與 wiki 分開、每個成品一個子資料夾、內容須來自 wiki 並標註引用；log 新增 `output` 動作
+
+## [2026-11-28] output | Case Interview 入門與實作投影片：製作流程圖
+- 新增：outputs/case-interview-intro/workflow.md（Mermaid 流程圖、各步驟輸入產出、素材對照）
+- 需求：新手對象、15–20 頁、6 種題型＋Bain Coffee Shop 模擬對話實操、單一 HTML 檔、大綱完成後由使用者確認
