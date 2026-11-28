@@ -153,3 +153,7 @@ type: log
 - 驗證：遠端 23 筆 commit、PDF 0 份、作者皆為 noreply 信箱；wiki 頁面可開啟
 - 待使用者開啟 GitHub Pages 後，簡報連結才會生效
 - 之後更新：本機 commit 後再跑一次 sh tools/export-github.sh
+
+## [2026-11-28] output | GitHub Pages 開啟
+- 簡報連結可開啟：https://llatisha3-lab.github.io/case-interview-wiki/outputs/case-interview-intro/case-interview-intro.html（19 頁、換頁與先想再看正常）
+- wiki 連結：https://github.com/llatisha3-lab/case-interview-wiki/blob/main/wiki/index.md
