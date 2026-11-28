@@ -1,7 +1,7 @@
 ---
 title: 「Case Interview 入門與實作」投影片 — 大綱
 type: output-outline
-status: 待使用者確認
+status: 已確認（2026-11-28）
 created: 2026-11-28
 updated: 2026-11-28
 ---
