@@ -38,9 +38,8 @@ updated: 2026-11-28
 - [McKinsey Electro-Light](sources/2026-11-28_mckinsey_electro-light-case.md) — case｜飲料新品上市：框架、損益平衡市占 12.5%、brainstorming
 - [McKinsey Diconsa](sources/2026-11-28_mckinsey_diconsa-case.md) — case｜偏鄉金融服務：利害關係人框架、5.46 億披索估算、問卷判讀；⚠️ 原文 Region 筆誤
 - [Bain Coffee Shop](sources/2026-11-28_bain_coffee-shop-case.md) — case｜劍橋開咖啡店：top-down 700 萬杯、損益平衡約 3% 市占
-- [Bain FashionCo](sources/2026-11-28_bain_fashionco-case.md) — case｜女裝營收下滑：趨勢、增營收方法優缺點、促銷方案比較；⚠️ $50M vs. $75M 矛盾、better answer 未展開
+- [Bain FashionCo](sources/2026-11-28_bain_fashionco-case.md) — case｜女裝營收下滑：趨勢、增營收方法優缺點、促銷方案比較、風險與下一步；⚠️ 官方差額 $50M 與其總額不符（應為 $75M）
 
 ## 已知缺漏
 
 - McKinsey Interviewing 官方頁：PEI 四個主題未展開
-- Bain FashionCo：建議段落的「A better answer」未展開

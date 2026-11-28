@@ -29,9 +29,9 @@ Bain 練習題把建議分成兩層，直接示範加分在哪裡：
 | 案例 | Good answer | Better answer 多了什麼 |
 |---|---|---|
 | [Coffee Shop](../sources/2026-11-28_bain_coffee-shop-case.md) | 可以開：損益平衡只要約 3% 市占 | **時間維度**（多久能回收開店成本）＋**下一步要問的問題**（go-to-market、差異化、競爭結構） |
-| [FashionCo](../sources/2026-11-28_bain_fashionco-case.md) | 選 Option B，營收較高 | ⚠️ 原文未展開，內容缺漏 |
+| [FashionCo](../sources/2026-11-28_bain_fashionco-case.md) | 選 Option B，第一年營收較高 | **時間維度**（第二年會員增加時 A 可能較好）＋**未處理的根本問題**（風格與科技）＋**下一步**（測試會員方案、做問卷取得數據） |
 
-**歸納**：good answer 回答「是什麼」，better answer 再補上**風險、假設的弱點、下一步**，也就是下面結構的後兩層。
+**歸納**：good answer 回答「是什麼」，better answer 再補上**風險、時間維度、下一步**，也就是下面結構的後兩層。兩個 Bain 案例的 better answer 都提醒：第一年的數字不等於長期的答案。
 
 ## 建議的結構
 ```

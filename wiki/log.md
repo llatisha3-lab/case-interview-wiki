@@ -52,3 +52,8 @@ type: log
 - 更新：profitability、pricing（價格彈性、折扣設計）、growth-strategy、qualitative-questions、synthesis-and-recommendation、case-interview-overview
 - 標註：⚠️ 官方寫 Option B 多 $50M，依官方計算應為 $75M
 - 缺漏：⚠️ 建議段落「A better answer」未展開
+
+## [2026-11-28] ingest | Bain FashionCo.（補完 better answer）
+- raw：2026-11-28_bain_fashionco-case.pdf 以使用者重印的完整版取代（舊版缺建議段落的 better answer；舊版保留在 git 歷史）
+- 更新：sources/2026-11-28_bain_fashionco-case（better answer：風險與下一步）、synthesis-and-recommendation、profitability、index
+- 複查 $50M vs. $75M：官方兩個總額 $1.075B、$1.15B 經逐項重算皆正確，差額為 $75M；試過不算入會費、與原本營收相比等解讀，皆無法得到 $50M → 維持「官方建議文字的差額有誤」，不影響結論
