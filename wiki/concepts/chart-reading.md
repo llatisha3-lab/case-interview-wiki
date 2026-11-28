@@ -2,7 +2,7 @@
 title: 圖表判讀
 type: concept
 tags: [charts, data-interpretation, quantitative]
-sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_mckinsey_electro-light-case]
+sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_mckinsey_electro-light-case, 2026-11-28_mckinsey_diconsa-case]
 created: 2026-11-28
 updated: 2026-11-28
 ---
@@ -26,8 +26,25 @@ updated: 2026-11-28
 - 判讀要小心：「其他 70%」無法單從圖判斷是很多小品牌還是少數中型品牌。
   ⚠️ 官方 Q3 答案稱此市場「minimal market fragmentation（不分散）」，若直覺把 70% 讀成「市場很零散」就會和官方說法矛盾。遇到這種情況應該**先問面試官「其他」的組成**，不要自行假設。
 
-## 待補充
-- McKinsey Diconsa Q3 的問卷與門市資料圖（待收錄）。
+## 案例：Diconsa 問卷長條圖＋門市資料表
+（來源：[Diconsa](../sources/2026-11-28_mckinsey_diconsa-case.md)，完整數字見來源頁）
+
+這題要**把兩份資料交叉比對**：問卷說明「人們怎麼想」，門市表說明「為什麼」。
+
+| 觀察（問卷） | 解釋（門市表） |
+|---|---|
+| B 區安全感最低（1.9） | B 區犯罪率最高 |
+| B 區最不相信能領到補助（2.5） | B 區倉庫只有 10 座，貨車要跑更遠，更容易被劫 |
+| B 區最不樂意（2.9） | 倉庫少，貨品可能常送不到，門市本來就不可靠 |
+| 三區都認為比較快（4.9） | —— |
+| 不是每區都認為比較省錢 | —— |
+| A 區最樂意（4.8） | A 區門市密度最高，要走的路最短 |
+
+**可學的技巧**：
+- 先看**全部一樣**的那一列（「比較快」都是 4.9），再看**差最多**的那一欄（Region B）。
+- 官方提示「找出不明顯的趨勢」：題目沒直接問倉庫，但倉庫數是解釋 B 區的關鍵。
+- 也要提出反向解釋：B 區警力最高，可能是近期加派，長期或許能改善，但也可能有貪腐問題。
+- ⚠️ 官方答案最後一句寫「Region B 要走的路最短」，依資料應為 Region A，是原文筆誤。
 
 ## 相關頁面
 - [Market Sizing](market-sizing.md)

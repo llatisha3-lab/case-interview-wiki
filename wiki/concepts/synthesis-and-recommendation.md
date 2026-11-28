@@ -2,7 +2,7 @@
 title: Synthesis 與建議
 type: concept
 tags: [synthesis, recommendation, so-what, 80-20]
-sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_mckinsey_electro-light-case]
+sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_mckinsey_electro-light-case, 2026-11-28_bain_coffee-shop-case, 2026-11-28_bain_fashionco-case]
 created: 2026-11-28
 updated: 2026-11-28
 ---
@@ -22,6 +22,16 @@ updated: 2026-11-28
 
 ## So what 範例
 [Electro-Light](../sources/2026-11-28_mckinsey_electro-light-case.md) Q2：算出 12.5% 後，官方答案沒有停在數字，而是補一句「**因此 Electro-Light 必須成為市場第二名**」。這就是把計算結果轉成商業意涵。
+
+## Good vs. Better answer（Bain）
+Bain 練習題把建議分成兩層，直接示範加分在哪裡：
+
+| 案例 | Good answer | Better answer 多了什麼 |
+|---|---|---|
+| [Coffee Shop](../sources/2026-11-28_bain_coffee-shop-case.md) | 可以開：損益平衡只要約 3% 市占 | **時間維度**（多久能回收開店成本）＋**下一步要問的問題**（go-to-market、差異化、競爭結構） |
+| [FashionCo](../sources/2026-11-28_bain_fashionco-case.md) | 選 Option B，營收較高 | ⚠️ 原文未展開，內容缺漏 |
+
+**歸納**：good answer 回答「是什麼」，better answer 再補上**風險、假設的弱點、下一步**，也就是下面結構的後兩層。
 
 ## 建議的結構
 ```

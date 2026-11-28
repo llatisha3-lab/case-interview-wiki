@@ -2,7 +2,7 @@
 title: 必備公式
 type: concept
 tags: [formulas, profit, roi, market-share]
-sources: [2026-11-28_hackingthecaseinterview_case-interview-guide]
+sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_bain_coffee-shop-case]
 created: 2026-11-28
 updated: 2026-11-28
 ---
@@ -24,7 +24,7 @@ updated: 2026-11-28
 | 公式 | 說明 |
 |---|---|
 | ROI = Profit ÷ Investment Cost | 投資報酬率 |
-| Payback Period = Investment Cost ÷ Annual Profit | 回本年數 |
+| Payback Period = Investment Cost ÷ Annual Profit | 回本年數；[Coffee Shop](../sources/2026-11-28_bain_coffee-shop-case.md) 的 better answer 就是補上這個觀點 |
 
 ## Operations
 | 公式 | 說明 |

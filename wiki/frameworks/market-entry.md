@@ -2,7 +2,7 @@
 title: Market Entry
 type: framework
 tags: [market-entry, market-attractiveness, competition]
-sources: [2026-11-28_hackingthecaseinterview_case-interview-guide]
+sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_mckinsey_diconsa-case, 2026-11-28_bain_coffee-shop-case]
 created: 2026-11-28
 updated: 2026-11-28
 ---
@@ -27,8 +27,19 @@ updated: 2026-11-28
 - 預期獲利可用 [必備公式](../concepts/key-formulas.md) 中的 ROI、Payback Period。
 - 結構與 [New Product Launch](new-product-launch.md) 高度相似：「進新市場」與「推新產品」都是 市場 → 競爭 → 能力 → 獲利。
 
-## 待補充
-- 尚無實際 market entry 案例（McKinsey Diconsa 待收錄）。
+## 案例比較
+
+| | [Coffee Shop](../sources/2026-11-28_bain_coffee-shop-case.md)（Bain） | [Diconsa](../sources/2026-11-28_mckinsey_diconsa-case.md)（McKinsey） |
+|---|---|---|
+| 情境 | 朋友在劍橋開咖啡店 | 用 Diconsa 商店網路提供偏鄉金融服務 |
+| 決策者目標 | 賺錢 | 社會效益（降低貧窮） |
+| 框架 | Profit tree＋機會大小／開店成本／go-to-market | 依利害關係人拆：居民的好處／政府與銀行的好處／風險 |
+| 計算 | Top-down 市場規模 → 損益平衡 → 所需市占約 3% | 居民一年可省下的總成本 5.46 億披索 |
+| 加分點 | 回收期、差異化、競爭結構 | 從倉庫數推出信任度與門市可靠度 |
+
+**觀察**：
+- 標準的「市場／競爭／能力／獲利」適合營利型題目。客戶是基金會或政府時，「獲利」要換成**各方的效益**，「能力」要加上**執行風險**。（來源：[Diconsa](../sources/2026-11-28_mckinsey_diconsa-case.md)）
+- 小型開店題的核心通常是「市場夠不夠大 → 要多少才能打平」，再用競爭結構判斷那個市占拿不拿得到。（來源：[Coffee Shop](../sources/2026-11-28_bain_coffee-shop-case.md)）
 
 ## 相關頁面
 - [New Product Launch](new-product-launch.md)

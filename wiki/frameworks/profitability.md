@@ -2,7 +2,7 @@
 title: Profitability
 type: framework
 tags: [profitability, revenue, cost]
-sources: [2026-11-28_hackingthecaseinterview_case-interview-guide]
+sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_bain_fashionco-case]
 created: 2026-11-28
 updated: 2026-11-28
 ---
@@ -34,11 +34,22 @@ Profit = Revenue − Costs
 - 先分「內部 vs. 外部」或「營收 vs. 成本」，再往下拆，保持 [MECE](../concepts/mece.md)。
 - 每拆到一層就問 so what：這個發現對「利潤為什麼下滑」代表什麼？
 
-## 待補充
-- 尚無實際 profitability 案例（Bain FashionCo 待收錄）。
+## 案例：Bain FashionCo（營收面）
+（來源：[FashionCo](../sources/2026-11-28_bain_fashionco-case.md)）
+- 女裝公司連續 5 年營收下滑。這題只看 Revenue 那一支，沒有拆成本。
+- **找原因**：Bain 從**市場趨勢**（市場銷售、產業新進展、顛覆者）與**消費者趨勢**（我們賣的風格、消費者要什麼）切入，對應 HTCI「顧客／競爭／市場趨勢」的外部角度。
+- **提升營收的三條路**剛好對應 Revenue = Price × Quantity，再加上產品組合：
+  - 轉換風格 → 產品組合（mix）
+  - 漲價 → Price（要考慮需求價格彈性，見 [Pricing](pricing.md)）
+  - 促銷與廣告 → Quantity
+- ⚠️ 兩個促銷方案只比營收、沒比利潤。題目問營收時照題目答，但給建議時應補一句「還要看毛利」。
+
+## 使用提醒（續）
+- 題目只說「營收下滑」時，先確認客戶在意的是營收還是利潤，再決定要不要拆成本那一支（HTCI Tip #1：確認問題）。
 
 ## 相關頁面
 - [必備公式](../concepts/key-formulas.md)
 - [Breakeven Analysis](../concepts/breakeven-analysis.md)
 - [Pricing](pricing.md)
 - [Growth Strategy](growth-strategy.md)
+- [FashionCo](../sources/2026-11-28_bain_fashionco-case.md)

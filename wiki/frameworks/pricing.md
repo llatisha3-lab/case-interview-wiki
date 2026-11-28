@@ -2,7 +2,7 @@
 title: Pricing
 type: framework
 tags: [pricing, willingness-to-pay, cost-based, competitor-based]
-sources: [2026-11-28_hackingthecaseinterview_case-interview-guide]
+sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_bain_fashionco-case]
 created: 2026-11-28
 updated: 2026-11-28
 ---
@@ -26,6 +26,10 @@ Cost-based          Competitor-based        Value-based
 
 ## 案例連結
 - [Electro-Light](../sources/2026-11-28_mckinsey_electro-light-case.md)：售價 $2 vs. 成本 $1.90，單位利潤只有 $0.10，因此需要很大銷量才能打平；Q3 也提醒目標價要與競品及消費者預期一致。
+
+- [FashionCo](../sources/2026-11-28_bain_fashionco-case.md)：
+  - **漲價**的缺點：「銷量不變」的假設不太可能成立，要先研究**需求價格彈性（elasticity of demand）**，一般而言漲價會讓銷量下滑。
+  - **折扣的兩種設計**：永久折扣（會員 8 折＋入會費）vs. 間歇性特價（每年 3 個月 8 折，帶動銷量加倍）。比較時要把「折扣讓營收減少」和「銷量增加讓營收增加」兩個效果都算進去。
 
 ## 相關頁面
 - [Profitability](profitability.md)

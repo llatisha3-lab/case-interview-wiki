@@ -2,7 +2,7 @@
 title: Growth Strategy
 type: framework
 tags: [growth, organic, inorganic, acquisition]
-sources: [2026-11-28_hackingthecaseinterview_case-interview-guide]
+sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_bain_fashionco-case]
 created: 2026-11-28
 updated: 2026-11-28
 ---
@@ -29,6 +29,9 @@ updated: 2026-11-28
 3. Inorganic：考慮可能的收購與合作對象。
 
 （來源：[HTCI 指南](../sources/2026-11-28_hackingthecaseinterview_case-interview-guide.md)）
+
+## 案例連結
+- [FashionCo](../sources/2026-11-28_bain_fashionco-case.md)：轉換風格、漲價、促銷都屬於 organic 成長中的「既有營收來源」。
 
 ## 相關頁面
 - [Market Entry](market-entry.md)（新市場）

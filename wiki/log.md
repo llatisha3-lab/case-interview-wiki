@@ -33,3 +33,22 @@ type: log
 ## [2026-11-28] 待收錄 | Diconsa、Bain Coffee Shop、Bain FashionCo
 - Diconsa：headless 下載缺所有 Reveal Answer、Q3 圖表，被 cookie 視窗遮擋 → 請使用者印 PDF
 - Bain 兩題：Cloudflare 驗證擋下 → 請使用者印 PDF
+
+## [2026-11-28] ingest | McKinsey Diconsa
+- raw：2026-11-28_mckinsey_diconsa-case.pdf（使用者展開後列印；4 題解答與 Q3 圖表完整）
+- 新增：sources 頁
+- 更新：market-entry、market-sizing、chart-reading、qualitative-questions、mece（利害關係人拆法）、key-numbers、case-interview-overview、mckinsey-interview-process
+- 標註：⚠️ 原文 Q3 最後一點「Region B」應為 Region A；⚠️ 墨西哥人口 1.4 億 vs. HTCI 1.25 億
+
+## [2026-11-28] ingest | Bain Coffee Shop Co.
+- raw：2026-11-28_bain_coffee-shop-case.pdf（使用者展開後列印；完整）
+- 新增：sources 頁
+- 更新：market-entry、market-sizing（top-down vs. bottom-up）、breakeven-analysis（兩案例對照）、synthesis-and-recommendation（good vs. better）、key-formulas、key-numbers、case-interview-overview
+- 驗算：700 萬杯、204,675 杯、約 2.9% 市占，皆正確
+
+## [2026-11-28] ingest | Bain FashionCo.
+- raw：2026-11-28_bain_fashionco-case.pdf（使用者展開後列印）
+- 新增：sources 頁
+- 更新：profitability、pricing（價格彈性、折扣設計）、growth-strategy、qualitative-questions、synthesis-and-recommendation、case-interview-overview
+- 標註：⚠️ 官方寫 Option B 多 $50M，依官方計算應為 $75M
+- 缺漏：⚠️ 建議段落「A better answer」未展開

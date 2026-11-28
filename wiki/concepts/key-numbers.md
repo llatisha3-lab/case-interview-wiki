@@ -2,7 +2,7 @@
 title: 常用數字
 type: concept
 tags: [numbers, population, market-sizing]
-sources: [2026-11-28_hackingthecaseinterview_case-interview-guide]
+sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_mckinsey_diconsa-case, 2026-11-28_bain_coffee-shop-case]
 created: 2026-11-28
 updated: 2026-11-28
 ---
@@ -32,7 +32,9 @@ updated: 2026-11-28
 
 ## 使用提醒
 - 面試官常會直接給數字（例：Electro-Light 給定市場 80 億加侖），**有給就用給的**。
-- 有些題目會給和真實世界不同的假設數字。例：McKinsey Diconsa 題假設墨西哥人口 1.4 億、每戶 4 人，和本表不同，以題目為準。（Diconsa 原文待收錄）
+- 有些題目會給和本表不同的假設數字，**以題目為準**：
+  - ⚠️ [Diconsa](../sources/2026-11-28_mckinsey_diconsa-case.md) 假設墨西哥人口 **1.4 億**、每戶 **4 人**；本表是 1.25 億、每戶 2.5 人。
+  - [Coffee Shop](../sources/2026-11-28_bain_coffee-shop-case.md) 用「一年約 **350 天**」計算，比 365 好算。
 
 ## 相關頁面
 - [Market Sizing](market-sizing.md)

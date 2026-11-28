@@ -29,12 +29,12 @@ updated: 2026-11-28
 | 題目 | 主題 | wiki 收錄 |
 |---|---|---|
 | Electro-Light | 飲料新品上市 | ✅ [Electro-Light](../sources/2026-11-28_mckinsey_electro-light-case.md) |
-| Diconsa | 用墨西哥零售網路提供基本金融服務 | ⏳ 待收錄 |
+| Diconsa | 用墨西哥零售網路提供基本金融服務 | ✅ [Diconsa](../sources/2026-11-28_mckinsey_diconsa-case.md) |
 | Beautify | 美妝門市顧問改用虛擬通路 | — |
 | Transforming a national education system | 診斷並改善國家教育體系 | — |
 | Talbot Trucks | 歐洲卡車廠是否投資電動卡車 | — |
 
-**McKinsey 練習題的共同形式**（目前從 Electro-Light 觀察）：interviewer-led、3–4 題依序為「框架 → 計算 → 圖表／brainstorming」，每題附 helpful hints 與參考答案。
+**McKinsey 練習題的共同形式**（從 Electro-Light、Diconsa 觀察）：interviewer-led、3–4 題依序為「框架 → 計算 → 圖表 → brainstorming」，每題附 helpful hints 與參考答案。最後的 brainstorming 題提示都是「依題目提出的議題分組」。和 Bain 的比較見 [Case Interview 總覽](case-interview-overview.md)。
 
 ## AI 使用規範
 | ✅ 鼓勵 | ❌ 禁止 |
