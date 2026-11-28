@@ -15,7 +15,7 @@ FILTER_BRANCH_SQUELCH_WARNING=1 git filter-branch -f \
     GIT_COMMITTER_NAME="llatisha3-lab"; GIT_COMMITTER_EMAIL="llatisha3-lab@users.noreply.github.com"
     export GIT_AUTHOR_NAME GIT_AUTHOR_EMAIL GIT_COMMITTER_NAME GIT_COMMITTER_EMAIL' \
   -- main >/dev/null
-if git log --all --name-only --format= | grep -qi '\.pdf$'; then echo "PDF 仍在紀錄中，停止推送"; exit 1; fi
+if git log main --name-only --format= | grep -qi '\.pdf$'; then echo "PDF 仍在紀錄中，停止推送"; exit 1; fi
 git remote set-url origin "$REMOTE"
 git push origin main
 rm -rf "$WORK"
