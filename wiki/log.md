@@ -120,3 +120,9 @@ type: log
 - 使用者確認 v4 → 寫入 outputs/slides-workflow.md（v2 的文字規則＋v4 流程圖；作者層／讀者層只寫在文字規則）
 - CLAUDE.md outputs 規則：重新加入「讀者看不到 wiki」與作者層引用規則
 - record.md：v4 標為定案，v2、v3 標為未採用，討論紀錄補上定案
+
+## [2026-11-28] output | Case Interview 入門與實作投影片 2nd：讀者設定與大綱
+- 1st test 的 outline.md、script.md 改名為 outline_1st-test.md、script_1st-test.md 保留
+- record.md 新增「讀者設定」：完全沒聽過 case interview、看不到 wiki、其他官方題只在最後練習清單出現、題型配一句題目例、保留 Source
+- 新 outline.md（19 頁）：P2 介紹顧問公司；P4–P6 改用一句題目例；刪除 P15、P17 的跨案例對照；P19 每題附情境；附 ③-1 讀者視角自查（全部通過）
+- 狀態：等待使用者確認大綱

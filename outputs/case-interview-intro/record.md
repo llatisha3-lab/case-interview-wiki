@@ -15,16 +15,20 @@ updated: 2026-11-28
 |---|---|---|
 | ① 釐清需求 | ✅ | 本檔「需求」 |
 | ② 盤點 wiki 素材 | ✅ 素材足夠，不需補 wiki | 本檔「素材對照」 |
-| ③ 大綱 | ✅ 19 頁 | [outline.md](outline.md) |
+| ③ 大綱 | ✅ 19 頁（1st test） | [outline_1st-test.md](outline_1st-test.md) |
 | ⏸ 確認大綱 | ✅ 2026-11-28 通過 | |
 | ⏸ 確認風格 | ✅ 2026-11-28 確認 | 本檔「風格設定」 |
-| ④ 文字稿 | ✅ 19 頁、4 個先想再看 | [script.md](script.md) |
+| ④ 文字稿 | ✅ 19 頁、4 個先想再看（1st test） | [script_1st-test.md](script_1st-test.md) |
 | 回寫 wiki | ✅ Coffee Shop 補充說明「1 杯」是會喝咖啡的人的平均（原先誤判為題目不一致，經使用者指正後更正） | [Coffee Shop](../../wiki/sources/2026-11-28_bain_coffee-shop-case.md) |
 | ⑤ 製作 HTML | ✅ 1st test | [case-interview-intro_1st-test.html](case-interview-intro_1st-test.html) |
 | ⑥ 核對 | ✅（只檢查正確性，未檢查讀者視角） | 本檔「核對結果」 |
 | ⑦ 收尾 | ✅ | wiki/log.md、git commit |
 | ⑧ 使用者試看 | ❌ 發現 2 個問題 | 本檔「測試回饋：1st test」 |
-| 修正 | ✅ 流程圖 v4 定案並寫入通用流程；⏳ 簡報內容尚未依新流程重做 | 本檔「流程圖版本」 |
+| 修正 | ✅ 流程圖 v4 定案並寫入通用流程 | 本檔「流程圖版本」 |
+| **2nd：① 讀者設定** | ✅ 2026-11-28 | 本檔「讀者設定」 |
+| **2nd：③ 大綱** | ✅ 19 頁 | [outline.md](outline.md) |
+| **2nd：③-1 讀者視角自查** | ✅ 全部通過 | outline.md 最後一節 |
+| **2nd：⏸ 確認大綱** | ⏳ 等待使用者確認 | |
 
 ## 需求
 
@@ -38,6 +42,16 @@ updated: 2026-11-28
 | 實操方式 | 面試官與候選人的模擬對話，中間穿插說明 |
 | 成品 | 單一 HTML 檔，瀏覽器開啟、方向鍵換頁、不需網路 |
 | 存放 | `outputs/case-interview-intro/` |
+
+## 讀者設定（2026-11-28，依 v4 流程補上）
+
+| 項目 | 決定 |
+|---|---|
+| 先備知識 | 完全沒聽過 case interview，也不熟商業術語：每個英文術語、公司名第一次出現都要解釋 |
+| 會不會看到 wiki | 不會。投影片上不出現 wiki 的內部狀態或管理用語 |
+| 其他官方練習題 | 內文只用 Coffee Shop；Electro-Light、FashionCo、Diconsa 只在最後的練習清單出現，每題附一句情境介紹 |
+| 題型的例子 | 每種題型配一句讀者一看就懂的題目，不寫案例名稱 |
+| Source 註腳 | 保留，寫原始出處（Bain、McKinsey、HackingTheCaseInterview.com） |
 
 ## 素材對照
 

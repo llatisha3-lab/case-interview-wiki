@@ -8,7 +8,7 @@ updated: 2026-11-28
 
 # 「Case Interview 入門與實作」投影片 — 逐頁文字稿
 
-依 [outline.md](outline.md)（已確認）與 [record.md](record.md) 的風格設定撰寫。
+依 [outline_1st-test.md](outline_1st-test.md)（已確認）與 [record.md](record.md) 的風格設定撰寫。
 
 **格式說明**
 - **標題** = 投影片上的結論式標題（action title）
