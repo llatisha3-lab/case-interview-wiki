@@ -82,3 +82,9 @@ type: log
 - 新增：outputs/slides-workflow.md（以 wiki 為知識來源製作任何簡報的通用流程圖：釐清需求 → 盤點素材（不足則補 wiki）→ 大綱 ⏸ → 風格 ⏸ → 文字稿 → 製作 → 核對 → 收尾，並含回寫 wiki）
 - outputs/case-interview-intro/workflow.md 改名為 record.md，改寫為依通用流程的製作紀錄（需求、素材、風格、進度）
 - 更新：CLAUDE.md 的 outputs 規則指向通用流程；outline.md 連結
+
+## [2026-11-28] output | Case Interview 入門與實作投影片：逐頁文字稿
+- 新增：outputs/case-interview-intro/script.md（19 頁；對話中英對照；P12–P14、P16 為先想再看；每頁含 Source 註腳與 wiki 引用）
+- 核對：連結皆有效；數字（700 萬杯、£409,350、204,675 杯、約 3%、12.5%）與 wiki 一致
+- 回寫 wiki：sources/2026-11-28_bain_coffee-shop-case 新增 ⚠️「平均每人 1 杯」與官方計算解讀不一致
+- 更新：record.md 進度
