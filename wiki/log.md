@@ -142,3 +142,8 @@ type: log
 - 兩個頁面預設私人，需由使用者在 claude.ai 的 Share 選單開放給老師
 - 驗證：本機伺服器測試 24 頁內部連結與 6 份 PDF 皆可開啟；claude.ai 上的實際頁面未在內建瀏覽器檢視（未登入）
 - wiki 更新後需重新產生 wiki.json 並重新發布才會同步
+
+## [2026-11-28] output | 改用 GitHub 分享
+- 使用者決定：改上傳 GitHub 公開儲存庫 llatisha3-lab/case-interview-wiki；來源 PDF 不上傳；刪除兩個 claude.ai 分享頁面（已刪除，連結失效）
+- 移除 outputs/share/（claude.ai 發布用副本）
+- 新增：README.md（給老師的入口）、raw/README.md（說明 PDF 不公開）、.nojekyll（GitHub Pages 直接提供 HTML）、tools/export-github.sh（匯出不含 PDF、作者改為 noreply 信箱的副本並推送；本機紀錄不變）
