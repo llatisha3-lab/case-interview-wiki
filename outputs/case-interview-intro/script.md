@@ -267,8 +267,8 @@ There are two ways. Top-down: start from a big number, like the total population
 有兩種做法。Top-down：從大數字（例如總人口）開始，一層一層縮小。Bottom-up：從小數字（例如每人每天喝幾杯）開始，一層一層放大。
 
 🟦 **面試官**
-Let's go with your framework. Assume Cambridge has 100,000 people, and on average each drinks one cup of coffee per day.
-就用你的框架來估吧。假設劍橋有 10 萬人，平均每人每天喝 1 杯咖啡。
+Let's go with your framework. Assume Cambridge has 100,000 people, and a coffee drinker has one cup a day on average.
+就用你的框架來估吧。假設劍橋有 10 萬人，會喝咖啡的人平均一天喝 1 杯。
 
 📌 **說明**：Bain 強調估算沒有「對」或「錯」，假設合理、說得出理由就好。
 
@@ -282,7 +282,7 @@ Let's go with your framework. Assume Cambridge has 100,000 people, and on averag
 **只算居民，劍橋一年在咖啡店買的咖啡約 700 萬杯**
 
 🤔 **先想再看**
-- 題目：劍橋 10 萬人、每人每天 1 杯。你會怎麼一層一層縮小到「在咖啡店買的杯數」？試著自己列出假設。
+- 題目：劍橋 10 萬人、會喝咖啡的人平均一天 1 杯。你會怎麼一層一層縮小到「在咖啡店買的杯數」？試著自己列出假設。
 - 答案（點開後，算式逐行顯示）：
 
 🟩 **候選人**
@@ -304,7 +304,7 @@ So the market is about 7 million cups a year.
 
 📌 **說明**
 - 一年用 **350 天**而不是 365 天：扣掉假日，也比較好算。
-- 留意題目用詞：面試官說「平均每人 1 杯」，官方計算則把 1 杯用在「每位喝咖啡的人」身上。遇到這種模糊處，先跟面試官確認再算。
+- 「1 杯」是**會喝咖啡的人**的平均，不是 10 萬人都喝，所以要先篩出成人和喝咖啡的人，再乘以 1 杯。
 
 `Source: Bain & Company, Coffee Shop Co.`
 📚 [Coffee Shop](../../wiki/sources/2026-11-28_bain_coffee-shop-case.md)、[Market Sizing](../../wiki/concepts/market-sizing.md)

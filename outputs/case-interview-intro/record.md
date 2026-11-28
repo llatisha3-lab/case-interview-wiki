@@ -19,7 +19,7 @@ updated: 2026-11-28
 | ⏸ 確認大綱 | ✅ 2026-11-28 通過 | |
 | ⏸ 確認風格 | ✅ 2026-11-28 確認 | 本檔「風格設定」 |
 | ④ 文字稿 | ✅ 19 頁、4 個先想再看 | [script.md](script.md) |
-| 回寫 wiki | ✅ Coffee Shop「平均每人 1 杯」的用詞與計算不一致，已補進來源頁 | [Coffee Shop](../../wiki/sources/2026-11-28_bain_coffee-shop-case.md) |
+| 回寫 wiki | ✅ Coffee Shop 補充說明「1 杯」是會喝咖啡的人的平均（原先誤判為題目不一致，經使用者指正後更正） | [Coffee Shop](../../wiki/sources/2026-11-28_bain_coffee-shop-case.md) |
 | ⑤ 製作 HTML | ⏳ 下一步 | case-interview-intro.html |
 | ⑥ 核對 | | 本檔「核對結果」 |
 | ⑦ 收尾 | | wiki/log.md、git commit |
