@@ -173,3 +173,11 @@ type: log
   - 2026-12-01_columbia-sipa_sample-cases.pdf（Columbia SIPA，4 頁，Timberland 登山鞋 guesstimate＋好壞回答標準）
   - 2026-12-01_berkeley-consulting_sample-case.pdf（Berkeley 顧問社團，3 頁，甜點餐車每週營收估算＋圖表）
 - 完整性：4 份皆為原生 PDF，文字與圖表完整
+
+## [2026-12-01] ingest | Darden、Yale、Columbia、Berkeley 4 份 market sizing 來源
+- 新增 sources 頁 4 頁：Darden Case Book 2018–2019、Yale 顧問面試指南、Columbia SIPA 範例題、Berkeley 甜點餐車範例
+- 大幅更新：concepts/market-sizing（流程與時間、top-down／bottom-up 範例、供給面估算、8 個案例、7 個技巧、壞答案特徵；補上原本缺的 bottom-up 範例）、concepts/key-numbers（每個年齡 400 萬、時間單位、各來源數字並列）
+- 更新：chart-reading、qualitative-questions、synthesis-and-recommendation、case-interview-overview、market-entry、new-product-launch、profitability、index、raw/README
+- 驗算：Darden 飯店備品 $912k／毛利約 26%、校車 $2.4 億、藥品 $1,500 萬；Yale 7,200 萬次、1,500 本
+- 標註：⚠️ 每戶人數 HTCI 2.5 人 vs. Yale 3–4 人；⚠️ Darden 校車題「13×2×2=53」應為 52（不影響答案）；⚠️ Darden 飯店題「.25%」應為每瓶 $0.25
+- Darden 其餘 9 題尚未整理（列入 index 已知缺漏）

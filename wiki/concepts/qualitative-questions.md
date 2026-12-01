@@ -2,9 +2,9 @@
 title: 質化題
 type: concept
 tags: [qualitative, brainstorming, business-judgment]
-sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_mckinsey_electro-light-case, 2026-11-28_mckinsey_diconsa-case, 2026-11-28_bain_fashionco-case]
+sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_mckinsey_electro-light-case, 2026-11-28_mckinsey_diconsa-case, 2026-11-28_bain_fashionco-case, 2026-12-01_darden_casebook-2018-2019, 2026-12-01_berkeley-consulting_sample-case]
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 
 # 質化題（Qualitative Questions）
@@ -49,6 +49,16 @@ Bain 的評分標準：
 - **Better answer**：每個點子附上**優點、缺點、可行性**。例：漲價的缺點是「銷量不變」的假設不太可能成立，需要研究價格彈性。
 
 → Brainstorming 不是比數量，而是比**分類清楚＋評估過**。
+
+## 案例：內部／外部分組（Darden 飯店備品題）
+（來源：[Darden](../sources/2026-12-01_darden_casebook-2018-2019.md)）
+題目：還需要知道什麼，才能判斷這個生意值不值得做？參考答案正好用 HTCI Tip #5 的兩分法：
+- **內部**：原料、人力、塑膠原料、配送、產能、設備投資與折舊
+- **外部**：競爭者數量、本地觀光與商務旅遊景氣、Airbnb 等替代威脅、永續趨勢
+
+## 案例：腦力激盪的廣度（Berkeley 甜點餐車）
+（來源：[Berkeley](../sources/2026-12-01_berkeley-consulting_sample-case.md)）
+「怎麼讓餐車賺最多？」的參考答案涵蓋行銷（車體、社群、在地行銷）、產品（獨特口味、有機純素）、營運（付款方式、出餐速度、自動化、共用餐車）。可以再整理成「營收面／成本面」兩組，會更有結構（本 wiki 的建議）。
 
 ## 相關頁面
 - [MECE](mece.md)

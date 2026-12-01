@@ -2,9 +2,9 @@
 title: 圖表判讀
 type: concept
 tags: [charts, data-interpretation, quantitative]
-sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_mckinsey_electro-light-case, 2026-11-28_mckinsey_diconsa-case]
+sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_mckinsey_electro-light-case, 2026-11-28_mckinsey_diconsa-case, 2026-12-01_berkeley-consulting_sample-case]
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 
 # 圖表判讀（Charts and Graphs）
@@ -45,6 +45,12 @@ updated: 2026-11-28
 - 官方提示「找出不明顯的趨勢」：題目沒直接問倉庫，但倉庫數是解釋 B 區的關鍵。
 - 也要提出反向解釋：B 區警力最高，可能是近期加派，長期或許能改善，但也可能有貪腐問題。
 - ⚠️ 官方答案最後一句寫「Region B 要走的路最短」，依資料應為 Region A，是原文筆誤。
+
+## 案例：Berkeley 甜點餐車長條圖
+（來源：[Berkeley](../sources/2026-12-01_berkeley-consulting_sample-case.md)）
+- 圖：5 台甜點餐車在 4 個地點的典型每日營收（約 $1,000–2,150）。
+- 參考答案的讀法：先找**最高與最低**（Crème Brûlée Cart 最高、Frozen Kuhsterd 最低），再找**地點的規律**（SoMa、South Berkeley 高於 Oakland、North Berkeley），最後提出解釋（可能是年輕人較多）並建議客戶怎麼用這個資訊（選地點）。
+- 也可以拿圖上的每日營收回頭檢查前面的週營收估算（本 wiki 的推論）。
 
 ## 相關頁面
 - [Market Sizing](market-sizing.md)

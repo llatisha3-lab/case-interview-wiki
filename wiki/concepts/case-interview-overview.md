@@ -2,9 +2,9 @@
 title: Case Interview 總覽
 type: concept
 tags: [overview, process, assessment-criteria]
-sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_mckinsey_interviewing-tips, 2026-11-28_mckinsey_electro-light-case, 2026-11-28_mckinsey_diconsa-case, 2026-11-28_bain_coffee-shop-case, 2026-11-28_bain_fashionco-case]
+sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_mckinsey_interviewing-tips, 2026-11-28_mckinsey_electro-light-case, 2026-11-28_mckinsey_diconsa-case, 2026-11-28_bain_coffee-shop-case, 2026-11-28_bain_fashionco-case, 2026-12-01_yale_consulting-interview-guide, 2026-12-01_darden_casebook-2018-2019]
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 
 # Case Interview 總覽
@@ -45,6 +45,19 @@ McKinsey 稱之為 **Problem Solving Interview**，強調沒有唯一解、要�
 
 ## 常見題型
 [Profitability](../frameworks/profitability.md)｜[Growth Strategy](../frameworks/growth-strategy.md)｜[Market Entry](../frameworks/market-entry.md)｜[M&A](../frameworks/m-and-a.md)｜[New Product Launch](../frameworks/new-product-launch.md)｜[Pricing](../frameworks/pricing.md)
+
+## 兩大類 case 與時間分配
+（來源：[Yale](../sources/2026-12-01_yale_consulting-interview-guide.md)）
+
+| | Market sizing case | Strategy case |
+|---|---|---|
+| 考什麼 | 在模糊問題下拆解、估算、溝通 | 把商業問題拆成子問題、要資料並分析 |
+| 時間 | 理解 1–2 → 結構 1–2 → 計算 8–10 → so what 約 2 分鐘 | 理解約 3 → 結構 2–3 → 分析 12–15 → 結論約 3 分鐘 |
+| 備註 | 答案常是一個合理區間 | 常內嵌一小題 market sizing |
+
+## 學校案例集的形式
+（來源：[Darden](../sources/2026-12-01_darden_casebook-2018-2019.md)）
+商學院案例集（例如 Darden）常把題目標成「仿某家顧問公司風格」，並有固定設計：**資訊只在候選人問到時才給**、每題附評分表（執行、溝通、behavioral）、每題開頭先問 1–2 題 behavioral 問題。這些是學生撰寫的練習題，不是顧問公司官方題目。
 
 ## 相關頁面
 - [McKinsey 面試流程](mckinsey-interview-process.md)

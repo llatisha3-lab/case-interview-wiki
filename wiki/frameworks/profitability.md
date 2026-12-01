@@ -2,9 +2,9 @@
 title: Profitability
 type: framework
 tags: [profitability, revenue, cost]
-sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_bain_fashionco-case]
+sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_bain_fashionco-case, 2026-12-01_columbia-sipa_sample-cases]
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 
 # Profitability（獲利分析）
@@ -47,6 +47,10 @@ Profit = Revenue − Costs
 
 ## 使用提醒（續）
 - 題目只說「營收下滑」時，先確認客戶在意的是營收還是利潤，再決定要不要拆成本那一支（HTCI Tip #1：確認問題）。
+
+## 案例：Columbia 鞋業營收持平
+（來源：[Columbia SIPA](../sources/2026-12-01_columbia-sipa_sample-cases.md)）
+好答案會先問兩件事：**公司有沒有獲利？是整個產業持平，還是只有我們？** 答案是有獲利、產業也持平，但市占從 40% 掉到 30%、主要對手從 30% 升到 50% → 真正的問題是被對手搶走市占。這呼應「先分清營收與利潤」和「從競爭者找原因」。
 
 ## 相關頁面
 - [必備公式](../concepts/key-formulas.md)

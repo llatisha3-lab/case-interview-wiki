@@ -2,9 +2,9 @@
 title: New Product Launch
 type: framework
 tags: [new-product, launch, breakeven, cannibalization]
-sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_mckinsey_electro-light-case]
+sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_mckinsey_electro-light-case, 2026-12-01_darden_casebook-2018-2019]
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 
 # New Product Launch（新產品上市）
@@ -43,6 +43,12 @@ updated: 2026-11-28
 
 ## 典型計算
 損益平衡 → 換算成所需市占 → 對照現有競品市占判斷可行性。見 [Breakeven Analysis](../concepts/breakeven-analysis.md)。
+
+## 案例：Darden 校車裝置（新產品要賣到哪個市場）
+（來源：[Darden](../sources/2026-12-01_darden_casebook-2018-2019.md)）
+- 新的車用通訊裝置先估美國校車市場（$2.4 億），再估第一年採用率（例如學校預算有限，10% 可能合理）。
+- **產品壽命會影響後續營收**：裝置壽命 5 年，第 1–4 年買過的學校第 5 年不會再買，所以第 5 年營收 =（市場 − 前 4 年營收）× 採用率。
+- 最後腦力激盪其他可能市場：貨運、大眾運輸、郵輪、遊覽車等。
 
 ## 相關頁面
 - [Market Entry](market-entry.md)（結構高度相似）

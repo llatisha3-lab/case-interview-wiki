@@ -2,9 +2,9 @@
 title: Market Entry
 type: framework
 tags: [market-entry, market-attractiveness, competition]
-sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_mckinsey_diconsa-case, 2026-11-28_bain_coffee-shop-case]
+sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_mckinsey_diconsa-case, 2026-11-28_bain_coffee-shop-case, 2026-12-01_darden_casebook-2018-2019]
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 
 # Market Entry（市場進入）
@@ -40,6 +40,10 @@ updated: 2026-11-28
 **觀察**：
 - 標準的「市場／競爭／能力／獲利」適合營利型題目。客戶是基金會或政府時，「獲利」要換成**各方的效益**，「能力」要加上**執行風險**。（來源：[Diconsa](../sources/2026-11-28_mckinsey_diconsa-case.md)）
 - 小型開店題的核心通常是「市場夠不夠大 → 要多少才能打平」，再用競爭結構判斷那個市占拿不拿得到。（來源：[Coffee Shop](../sources/2026-11-28_bain_coffee-shop-case.md)）
+
+## 案例：Darden 飯店備品（市場規模＋獲利判斷）
+（來源：[Darden](../sources/2026-12-01_darden_casebook-2018-2019.md)）
+飲料瓶製造商想跨足供應本地飯店備品：先估第一年市場（$912k），再用成本算出 100% 市占時毛利約 26%，和既有事業的 25% 比較 → 值得進入。這是「市場夠不夠大 → 賺不賺錢 → 和現有事業比」的完整示範。
 
 ## 相關頁面
 - [New Product Launch](new-product-launch.md)

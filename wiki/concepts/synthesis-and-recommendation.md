@@ -2,9 +2,9 @@
 title: Synthesis 與建議
 type: concept
 tags: [synthesis, recommendation, so-what, 80-20]
-sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_mckinsey_electro-light-case, 2026-11-28_bain_coffee-shop-case, 2026-11-28_bain_fashionco-case]
+sources: [2026-11-28_hackingthecaseinterview_case-interview-guide, 2026-11-28_mckinsey_electro-light-case, 2026-11-28_bain_coffee-shop-case, 2026-11-28_bain_fashionco-case, 2026-12-01_yale_consulting-interview-guide, 2026-12-01_darden_casebook-2018-2019, 2026-12-01_berkeley-consulting_sample-case]
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 
 # Synthesis 與建議
@@ -42,6 +42,11 @@ Bain 練習題把建議分成兩層，直接示範加分在哪裡：
 ├── 風險
 └── 下一步
 ```
+
+## 更多來源的一致做法
+- **So what 是 market sizing 的最後一步**：算出數字後要回答原問題、說明這個數字對決策的意義，並準備被追問（[Yale](../sources/2026-12-01_yale_consulting-interview-guide.md)）。
+- **估完先自我檢討**：Berkeley 的 abstraction test 會直接問「你的估計偏高還是偏低？漏了什麼？」，答案包括沒考慮季節、競爭、市場飽和、計算錯誤（[Berkeley](../sources/2026-12-01_berkeley-consulting_sample-case.md)）。
+- **結論的固定格式**：Darden 每題結尾都要求 **摘要 → 建議 → 風險 → 下一步**，和上面的「建議的結構」相同；例如飯店備品題：市場 $912k、毛利約 26% → 建議進入 → 風險是原料價格、單一區域、市占不可能 100% → 下一步看其他區域、原料避險（[Darden](../sources/2026-12-01_darden_casebook-2018-2019.md)）。
 
 ## 相關頁面
 - [Case Interview 總覽](case-interview-overview.md)
