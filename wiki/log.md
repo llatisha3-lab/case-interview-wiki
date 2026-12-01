@@ -163,3 +163,13 @@ type: log
 - 更新：outputs/slides-workflow.md（流程圖、步驟表、規則、修訂紀錄）、CLAUDE.md（outputs 規則用詞、新增「分享（GitHub）」）、record.md（新增 v5、v4 標為被取代、討論紀錄）
 - 確認點：3 個 → 2 個（大綱、試看）
 - 已推送到 GitHub
+
+## [2026-12-01] raw | 新增 4 份 market sizing 來源（尚未 ingest）
+- 使用者要求：上網找更多 MBB、知名大學的 market sizing 題目放進 raw/
+- 搜尋結果：McKinsey、BCG、Bain 官網沒有新的免費 market sizing 練習題（Bain 頁面上的 market sizing 題是外部付費網站 RocketBlocks 的）；排除 Kellogg 案例集（文件註明禁止外流）與 Scribd 等非官方轉載
+- 經使用者同意下載（皆為大學官方網域）：
+  - 2026-12-01_darden_casebook-2018-2019.pdf（UVA Darden 案例集，178 頁，含多題 market sizing：飯店備品、校車裝置、藥品營收等）
+  - 2026-12-01_yale_consulting-interview-guide.pdf（Yale 職涯中心，14 頁，含 market sizing 流程與範例）
+  - 2026-12-01_columbia-sipa_sample-cases.pdf（Columbia SIPA，4 頁，Timberland 登山鞋 guesstimate＋好壞回答標準）
+  - 2026-12-01_berkeley-consulting_sample-case.pdf（Berkeley 顧問社團，3 頁，甜點餐車每週營收估算＋圖表）
+- 完整性：4 份皆為原生 PDF，文字與圖表完整
